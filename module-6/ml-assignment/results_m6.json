@@ -1,0 +1,395 @@
+{
+ "churn_rules": {
+  "Support Calls > 5": {
+   "share_of_customers": 0.269,
+   "churn_rate": 1.0
+  },
+  "Payment Delay > 20": {
+   "share_of_customers": 0.191,
+   "churn_rate": 1.0
+  },
+  "Contract Length = Monthly": {
+   "share_of_customers": 0.198,
+   "churn_rate": 1.0
+  },
+  "Age > 50": {
+   "share_of_customers": 0.185,
+   "churn_rate": 1.0
+  },
+  "Total Spend < 500": {
+   "share_of_customers": 0.263,
+   "churn_rate": 1.0
+  }
+ },
+ "q1": {
+  "metrics": {
+   "accuracy": 0.8934,
+   "precision": 0.9234,
+   "recall": 0.8854,
+   "f1": 0.904,
+   "roc_auc": 0.959
+  },
+  "n_train": 352665,
+  "n_test": 88167,
+  "churn_rate": 0.5671,
+  "coef": {
+   "Total Spend": -1.457,
+   "Gender_Male": -1.149,
+   "Tenure": -0.136,
+   "Usage Frequency": -0.128,
+   "Subscription Type_Premium": -0.122,
+   "Subscription Type_Standard": -0.121,
+   "Contract Length_Quarterly": -0.013,
+   "Age": 0.445,
+   "Last Interaction": 0.525,
+   "Payment Delay": 0.925,
+   "Support Calls": 2.303,
+   "Contract Length_Monthly": 10.079
+  },
+  "cm": [
+   [
+    34494,
+    3673
+   ],
+   [
+    5730,
+    44270
+   ]
+  ],
+  "other_file": {
+   "accuracy": 0.5712,
+   "precision": 0.5251,
+   "recall": 0.9906,
+   "f1": 0.6864
+  },
+  "other_churn_rate": 0.4737
+ },
+ "q2": {
+  "metrics": {
+   "accuracy": 0.7877,
+   "precision": 0.8444,
+   "recall": 0.5507,
+   "f1": 0.6667
+  },
+  "best": {
+   "max_depth": 4,
+   "min_samples_leaf": 1
+  },
+  "cv_acc": 0.8132,
+  "importance": {
+   "Sex_male": 0.576,
+   "Pclass": 0.196,
+   "Age": 0.107,
+   "Fare": 0.063,
+   "Embarked_S": 0.037,
+   "SibSp": 0.012,
+   "Parch": 0.008,
+   "Embarked_C": 0.0,
+   "Embarked_Q": 0.0
+  },
+  "cm": [
+   [
+    103,
+    7
+   ],
+   [
+    31,
+    38
+   ]
+  ],
+  "survival_rate": 0.3838,
+  "n_train": 712,
+  "n_test": 179
+ },
+ "q3": {
+  "metrics": {
+   "accuracy": 0.7124,
+   "precision": 0.7802,
+   "recall": 0.6862,
+   "f1": 0.7302
+  },
+  "raw": {
+   "accuracy": 0.7106,
+   "precision": 0.7793,
+   "recall": 0.683,
+   "f1": 0.728
+  },
+  "cm": [
+   [
+    28503,
+    9664
+   ],
+   [
+    15689,
+    34311
+   ]
+  ],
+  "ranges": {
+   "Age": {
+    "min": 18.0,
+    "max": 65.0
+   },
+   "Usage Frequency": {
+    "min": 1.0,
+    "max": 30.0
+   },
+   "Payment Delay": {
+    "min": 0.0,
+    "max": 30.0
+   }
+  }
+ },
+ "q4": {
+  "table": [
+   {
+    "kernel": "Linear",
+    "C": 1,
+    "cv_f1": 0.9581,
+    "accuracy": 0.958,
+    "precision": 1.0,
+    "recall": 0.8868,
+    "f1": 0.94,
+    "support_vectors": 36,
+    "coef0": NaN,
+    "degree": NaN,
+    "gamma": NaN
+   },
+   {
+    "kernel": "Polynomial",
+    "C": 10,
+    "cv_f1": 0.9716,
+    "accuracy": 0.951,
+    "precision": 0.96,
+    "recall": 0.9057,
+    "f1": 0.932,
+    "support_vectors": 41,
+    "coef0": 1.0,
+    "degree": 2.0,
+    "gamma": "scale"
+   },
+   {
+    "kernel": "RBF",
+    "C": 10,
+    "cv_f1": 0.968,
+    "accuracy": 0.979,
+    "precision": 1.0,
+    "recall": 0.9434,
+    "f1": 0.9709,
+    "support_vectors": 51,
+    "coef0": NaN,
+    "degree": NaN,
+    "gamma": 0.01
+   }
+  ],
+  "n": 569,
+  "malignant": 212,
+  "n_test": 143,
+  "rbf_grid": {
+   "0.1": {
+    "0.0001": 0.0,
+    "0.001": 0.291,
+    "0.01": 0.912,
+    "0.1": 0.893,
+    "1.0": 0.0
+   },
+   "1.0": {
+    "0.0001": 0.33,
+    "0.001": 0.922,
+    "0.01": 0.95,
+    "0.1": 0.944,
+    "1.0": 0.024
+   },
+   "10.0": {
+    "0.0001": 0.922,
+    "0.001": 0.951,
+    "0.01": 0.968,
+    "0.1": 0.932,
+    "1.0": 0.059
+   },
+   "100.0": {
+    "0.0001": 0.951,
+    "0.001": 0.958,
+    "0.01": 0.956,
+    "0.1": 0.932,
+    "1.0": 0.059
+   },
+   "1000.0": {
+    "0.0001": 0.958,
+    "0.001": 0.949,
+    "0.01": 0.946,
+    "0.1": 0.932,
+    "1.0": 0.059
+   }
+  }
+ },
+ "q5": {
+  "table": [
+   {
+    "model": "Decision tree (default)",
+    "rcv_accuracy": 0.7874,
+    "rcv_accuracy_sd": 0.0283,
+    "rcv_f1": 0.7191,
+    "rcv_f1_sd": 0.0381,
+    "test_accuracy": 0.8268,
+    "test_precision": 0.7879,
+    "test_recall": 0.7536,
+    "test_f1": 0.7704
+   },
+   {
+    "model": "Decision tree (tuned)",
+    "rcv_accuracy": 0.809,
+    "rcv_accuracy_sd": 0.0211,
+    "rcv_f1": 0.7293,
+    "rcv_f1_sd": 0.0356,
+    "test_accuracy": 0.7877,
+    "test_precision": 0.8444,
+    "test_recall": 0.5507,
+    "test_f1": 0.6667
+   },
+   {
+    "model": "Random forest (default)",
+    "rcv_accuracy": 0.8101,
+    "rcv_accuracy_sd": 0.0285,
+    "rcv_f1": 0.7481,
+    "rcv_f1_sd": 0.0364,
+    "test_accuracy": 0.8045,
+    "test_precision": 0.7576,
+    "test_recall": 0.7246,
+    "test_f1": 0.7407
+   },
+   {
+    "model": "Random forest (tuned)",
+    "rcv_accuracy": 0.824,
+    "rcv_accuracy_sd": 0.0223,
+    "rcv_f1": 0.7385,
+    "rcv_f1_sd": 0.0334,
+    "test_accuracy": 0.8101,
+    "test_precision": 0.8723,
+    "test_recall": 0.5942,
+    "test_f1": 0.7069
+   }
+  ],
+  "rf_best": {
+   "max_depth": 4,
+   "max_features": "sqrt",
+   "min_samples_leaf": 1,
+   "n_estimators": 300
+  },
+  "effect": [
+   {
+    "model": "Decision tree",
+    "hyperparameter": "min_samples_leaf",
+    "min": 0.7725,
+    "max": 0.8118,
+    "range": 0.0393,
+    "best_value": "40"
+   },
+   {
+    "model": "Decision tree",
+    "hyperparameter": "max_depth",
+    "min": 0.7753,
+    "max": 0.8132,
+    "range": 0.0379,
+    "best_value": "4"
+   },
+   {
+    "model": "Decision tree",
+    "hyperparameter": "criterion",
+    "min": 0.7753,
+    "max": 0.7837,
+    "range": 0.0083,
+    "best_value": "entropy"
+   },
+   {
+    "model": "Random forest",
+    "hyperparameter": "max_depth",
+    "min": 0.7317,
+    "max": 0.8244,
+    "range": 0.0927,
+    "best_value": "4"
+   },
+   {
+    "model": "Random forest",
+    "hyperparameter": "min_samples_leaf",
+    "min": 0.7725,
+    "max": 0.8174,
+    "range": 0.045,
+    "best_value": "2"
+   },
+   {
+    "model": "Random forest",
+    "hyperparameter": "n_estimators",
+    "min": 0.7992,
+    "max": 0.8062,
+    "range": 0.007,
+    "best_value": "500"
+   },
+   {
+    "model": "Random forest",
+    "hyperparameter": "max_features",
+    "min": 0.7992,
+    "max": 0.8048,
+    "range": 0.0056,
+    "best_value": "sqrt"
+   }
+  ],
+  "sweep": {
+   "Decision tree|max_depth": {
+    "1": 0.7894,
+    "2": 0.7907,
+    "3": 0.8062,
+    "4": 0.8132,
+    "5": 0.8034,
+    "6": 0.8006,
+    "8": 0.7949,
+    "10": 0.7823,
+    "15": 0.7781,
+    "None": 0.7753
+   },
+   "Decision tree|min_samples_leaf": {
+    "1": 0.7753,
+    "2": 0.7781,
+    "5": 0.7879,
+    "10": 0.7893,
+    "20": 0.7725,
+    "40": 0.8118
+   },
+   "Decision tree|criterion": {
+    "gini": 0.7753,
+    "entropy": 0.7837
+   },
+   "Random forest|max_depth": {
+    "1": 0.7317,
+    "2": 0.7809,
+    "3": 0.823,
+    "4": 0.8244,
+    "5": 0.8174,
+    "6": 0.8174,
+    "8": 0.8132,
+    "10": 0.816,
+    "15": 0.7992,
+    "None": 0.8048
+   },
+   "Random forest|min_samples_leaf": {
+    "1": 0.8048,
+    "2": 0.8174,
+    "5": 0.8146,
+    "10": 0.8104,
+    "20": 0.8006,
+    "40": 0.7725
+   },
+   "Random forest|n_estimators": {
+    "10": 0.7992,
+    "50": 0.8034,
+    "100": 0.8048,
+    "200": 0.802,
+    "500": 0.8062
+   },
+   "Random forest|max_features": {
+    "sqrt": 0.8048,
+    "0.5": 0.802,
+    "None": 0.7992
+   }
+  }
+ }
+}

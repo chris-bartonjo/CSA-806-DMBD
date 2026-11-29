@@ -1,0 +1,38 @@
+erDiagram
+    dim_date ||--o{ fact_sales : "date_key"
+    dim_store ||--o{ fact_sales : "store_key"
+    dim_product ||--o{ fact_sales : "product_key"
+
+    fact_sales {
+        int date_key FK
+        int store_key FK
+        int product_key FK
+        numeric units_sold
+        int items_on_promotion
+    }
+    dim_date {
+        int date_key PK
+        date date_value
+        int year
+        int quarter
+        text quarter_label
+        int month
+        text month_name
+        int day
+        text day_of_week
+        text national_event
+    }
+    dim_store {
+        int store_key PK
+        int store_nbr
+        text city
+        text state
+        text region
+        text store_type
+        int cluster
+    }
+    dim_product {
+        int product_key PK
+        text family
+        text department
+    }

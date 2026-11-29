@@ -1,11 +1,11 @@
-# Local PostgreSQL 17 for the OLAP mini project.
+# Local PostgreSQL 17 for the Module 5 mini-project (Question 3 store warehouse).
 # Test credentials for this local database only.
 services:
   db:
     image: postgres:17
-    container_name: olap-postgres
+    container_name: store-dw-postgres
     environment:
-      POSTGRES_DB: supermarket_dw
+      POSTGRES_DB: store_dw
       POSTGRES_USER: dw
       POSTGRES_PASSWORD: dw_local_test
     ports:
@@ -13,7 +13,7 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U dw -d supermarket_dw"]
+      test: ["CMD-SHELL", "pg_isready -U dw -d store_dw"]
       interval: 3s
       retries: 20
 

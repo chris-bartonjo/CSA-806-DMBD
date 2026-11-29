@@ -1,0 +1,1567 @@
+{
+ "checks": {
+  "rows": 3000888,
+  "missing_values": 0,
+  "repeated_store_family_days": 0,
+  "negative_sales": 0,
+  "first_date": "2013-01-01",
+  "last_date": "2017-08-15",
+  "days_with_data": 1684,
+  "days_missing": [
+   "2013-12-25",
+   "2014-12-25",
+   "2015-12-25",
+   "2016-12-25"
+  ],
+  "stores": 54,
+  "families": 33,
+  "total_units": 1073644952.203,
+  "stores_opened_after_start": {
+   "20": "2015-02-13",
+   "21": "2015-07-24",
+   "22": "2015-10-09",
+   "29": "2015-03-20",
+   "36": "2013-05-09",
+   "42": "2015-08-21",
+   "52": "2017-04-20",
+   "53": "2014-05-29"
+  },
+  "families_with_gap_days": {
+   "BOOKS": 1392,
+   "BABY CARE": 789,
+   "CELEBRATION": 663,
+   "LADIESWEAR": 663,
+   "PLAYERS AND ELECTRONICS": 663,
+   "SCHOOL AND OFFICE SUPPLIES": 663,
+   "PET SUPPLIES": 656,
+   "HOME CARE": 635,
+   "MAGAZINES": 602,
+   "HOME AND KITCHEN I": 513,
+   "HOME AND KITCHEN II": 513,
+   "LIQUOR,WINE,BEER": 178,
+   "PRODUCE": 73,
+   "HOME APPLIANCES": 26
+  }
+ },
+ "reconcile": {
+  "warehouse_rows": 3000888,
+  "csv_rows": 3000888,
+  "warehouse_units": 1073644952.203,
+  "csv_units": 1073644952.203
+ },
+ "table_rows": {
+  "dim_date": 1688,
+  "dim_store": 54,
+  "dim_product": 33,
+  "fact_sales": 3000888
+ },
+ "slice_share": [
+  {
+   "school_units": 235337.0,
+   "all_units": 625212970.0,
+   "share_pct": 0.038
+  }
+ ],
+ "slice_month_region": [
+  {
+   "year_month": "2015-07",
+   "coast": 364.0,
+   "highlands": 1181.0,
+   "amazon": 0.0,
+   "all_regions": 1545.0
+  },
+  {
+   "year_month": "2015-08",
+   "coast": 652.0,
+   "highlands": 15496.0,
+   "amazon": 0.0,
+   "all_regions": 16148.0
+  },
+  {
+   "year_month": "2015-09",
+   "coast": 516.0,
+   "highlands": 15203.0,
+   "amazon": 0.0,
+   "all_regions": 15719.0
+  },
+  {
+   "year_month": "2015-10",
+   "coast": 692.0,
+   "highlands": 2235.0,
+   "amazon": 0.0,
+   "all_regions": 2927.0
+  },
+  {
+   "year_month": "2015-11",
+   "coast": 636.0,
+   "highlands": 1973.0,
+   "amazon": 3.0,
+   "all_regions": 2612.0
+  },
+  {
+   "year_month": "2015-12",
+   "coast": 597.0,
+   "highlands": 1788.0,
+   "amazon": 7.0,
+   "all_regions": 2392.0
+  },
+  {
+   "year_month": "2016-01",
+   "coast": 572.0,
+   "highlands": 2518.0,
+   "amazon": 18.0,
+   "all_regions": 3108.0
+  },
+  {
+   "year_month": "2016-02",
+   "coast": 391.0,
+   "highlands": 2409.0,
+   "amazon": 15.0,
+   "all_regions": 2815.0
+  },
+  {
+   "year_month": "2016-03",
+   "coast": 416.0,
+   "highlands": 2781.0,
+   "amazon": 21.0,
+   "all_regions": 3218.0
+  },
+  {
+   "year_month": "2016-04",
+   "coast": 5780.0,
+   "highlands": 3153.0,
+   "amazon": 17.0,
+   "all_regions": 8950.0
+  },
+  {
+   "year_month": "2016-05",
+   "coast": 7680.0,
+   "highlands": 2745.0,
+   "amazon": 2.0,
+   "all_regions": 10427.0
+  },
+  {
+   "year_month": "2016-06",
+   "coast": 751.0,
+   "highlands": 1710.0,
+   "amazon": 0.0,
+   "all_regions": 2461.0
+  },
+  {
+   "year_month": "2016-07",
+   "coast": 626.0,
+   "highlands": 1120.0,
+   "amazon": 0.0,
+   "all_regions": 1746.0
+  },
+  {
+   "year_month": "2016-08",
+   "coast": 744.0,
+   "highlands": 16323.0,
+   "amazon": 147.0,
+   "all_regions": 17214.0
+  },
+  {
+   "year_month": "2016-09",
+   "coast": 651.0,
+   "highlands": 22816.0,
+   "amazon": 89.0,
+   "all_regions": 23556.0
+  },
+  {
+   "year_month": "2016-10",
+   "coast": 800.0,
+   "highlands": 2328.0,
+   "amazon": 0.0,
+   "all_regions": 3128.0
+  },
+  {
+   "year_month": "2016-11",
+   "coast": 635.0,
+   "highlands": 1908.0,
+   "amazon": 0.0,
+   "all_regions": 2543.0
+  },
+  {
+   "year_month": "2016-12",
+   "coast": 356.0,
+   "highlands": 1694.0,
+   "amazon": 0.0,
+   "all_regions": 2050.0
+  },
+  {
+   "year_month": "2017-01",
+   "coast": 727.0,
+   "highlands": 2148.0,
+   "amazon": 0.0,
+   "all_regions": 2875.0
+  },
+  {
+   "year_month": "2017-02",
+   "coast": 376.0,
+   "highlands": 1413.0,
+   "amazon": 0.0,
+   "all_regions": 1789.0
+  },
+  {
+   "year_month": "2017-03",
+   "coast": 5552.0,
+   "highlands": 2692.0,
+   "amazon": 2.0,
+   "all_regions": 8246.0
+  },
+  {
+   "year_month": "2017-04",
+   "coast": 25061.0,
+   "highlands": 3613.0,
+   "amazon": 15.0,
+   "all_regions": 28689.0
+  },
+  {
+   "year_month": "2017-05",
+   "coast": 7157.0,
+   "highlands": 2492.0,
+   "amazon": 9.0,
+   "all_regions": 9658.0
+  },
+  {
+   "year_month": "2017-06",
+   "coast": 968.0,
+   "highlands": 1582.0,
+   "amazon": 5.0,
+   "all_regions": 2555.0
+  },
+  {
+   "year_month": "2017-07",
+   "coast": 1107.0,
+   "highlands": 7684.0,
+   "amazon": 6.0,
+   "all_regions": 8797.0
+  },
+  {
+   "year_month": "2017-08",
+   "coast": 419.0,
+   "highlands": 49688.0,
+   "amazon": 62.0,
+   "all_regions": 50169.0
+  }
+ ],
+ "slice_peak_month_state": [
+  {
+   "state": "Azuay",
+   "region": "Highlands",
+   "peak_month": "September",
+   "peak_units": 625.0,
+   "peak_share_pct": 20.1,
+   "state_units": 3113.0
+  },
+  {
+   "state": "Bolivar",
+   "region": "Highlands",
+   "peak_month": "August",
+   "peak_units": 215.0,
+   "peak_share_pct": 45.2,
+   "state_units": 476.0
+  },
+  {
+   "state": "Chimborazo",
+   "region": "Highlands",
+   "peak_month": "September",
+   "peak_units": 249.0,
+   "peak_share_pct": 44.9,
+   "state_units": 555.0
+  },
+  {
+   "state": "Cotopaxi",
+   "region": "Highlands",
+   "peak_month": "September",
+   "peak_units": 479.0,
+   "peak_share_pct": 44.0,
+   "state_units": 1088.0
+  },
+  {
+   "state": "El Oro",
+   "region": "Coast",
+   "peak_month": "April",
+   "peak_units": 2786.0,
+   "peak_share_pct": 65.4,
+   "state_units": 4262.0
+  },
+  {
+   "state": "Esmeraldas",
+   "region": "Coast",
+   "peak_month": "April",
+   "peak_units": 1257.0,
+   "peak_share_pct": 43.1,
+   "state_units": 2916.0
+  },
+  {
+   "state": "Guayas",
+   "region": "Coast",
+   "peak_month": "April",
+   "peak_units": 17903.0,
+   "peak_share_pct": 45.2,
+   "state_units": 39605.0
+  },
+  {
+   "state": "Imbabura",
+   "region": "Highlands",
+   "peak_month": "August",
+   "peak_units": 238.0,
+   "peak_share_pct": 55.5,
+   "state_units": 429.0
+  },
+  {
+   "state": "Loja",
+   "region": "Highlands",
+   "peak_month": "August",
+   "peak_units": 99.0,
+   "peak_share_pct": 21.5,
+   "state_units": 460.0
+  },
+  {
+   "state": "Los Rios",
+   "region": "Coast",
+   "peak_month": "April",
+   "peak_units": 3089.0,
+   "peak_share_pct": 51.1,
+   "state_units": 6046.0
+  },
+  {
+   "state": "Manabi",
+   "region": "Coast",
+   "peak_month": "April",
+   "peak_units": 2323.0,
+   "peak_share_pct": 52.8,
+   "state_units": 4399.0
+  },
+  {
+   "state": "Pastaza",
+   "region": "Amazon",
+   "peak_month": "August",
+   "peak_units": 209.0,
+   "peak_share_pct": 50.0,
+   "state_units": 418.0
+  },
+  {
+   "state": "Pichincha",
+   "region": "Highlands",
+   "peak_month": "August",
+   "peak_units": 70120.0,
+   "peak_share_pct": 47.6,
+   "state_units": 147299.0
+  },
+  {
+   "state": "Santa Elena",
+   "region": "Coast",
+   "peak_month": "April",
+   "peak_units": 158.0,
+   "peak_share_pct": 30.9,
+   "state_units": 511.0
+  },
+  {
+   "state": "Santo Domingo de los Tsachilas",
+   "region": "Coast",
+   "peak_month": "April",
+   "peak_units": 3325.0,
+   "peak_share_pct": 51.3,
+   "state_units": 6487.0
+  },
+  {
+   "state": "Tungurahua",
+   "region": "Highlands",
+   "peak_month": "August",
+   "peak_units": 9758.0,
+   "peak_share_pct": 56.5,
+   "state_units": 17273.0
+  }
+ ],
+ "slice_2016": {
+  "peak_coast": "2016-05",
+  "peak_highlands": "2016-09",
+  "coast_apr_may_share": 0.694,
+  "highlands_aug_sep_share": 0.636
+ },
+ "store_ranking": [
+  {
+   "store_nbr": 44,
+   "city": "Quito",
+   "store_type": "A",
+   "units": 62087553.0
+  },
+  {
+   "store_nbr": 45,
+   "city": "Quito",
+   "store_type": "A",
+   "units": 54498010.0
+  },
+  {
+   "store_nbr": 47,
+   "city": "Quito",
+   "store_type": "A",
+   "units": 50948310.0
+  },
+  {
+   "store_nbr": 3,
+   "city": "Quito",
+   "store_type": "D",
+   "units": 50481910.0
+  },
+  {
+   "store_nbr": 49,
+   "city": "Quito",
+   "store_type": "A",
+   "units": 43420096.0
+  }
+ ],
+ "drill_month": [
+  {
+   "year_month": "2016-01",
+   "month_name": "January",
+   "units": 1383672.0,
+   "days_open": 30,
+   "units_per_day": 46122.0,
+   "items_on_promotion": 3268
+  },
+  {
+   "year_month": "2016-02",
+   "month_name": "February",
+   "units": 1218532.0,
+   "days_open": 29,
+   "units_per_day": 42018.0,
+   "items_on_promotion": 4780
+  },
+  {
+   "year_month": "2016-03",
+   "month_name": "March",
+   "units": 1296019.0,
+   "days_open": 31,
+   "units_per_day": 41807.0,
+   "items_on_promotion": 4506
+  },
+  {
+   "year_month": "2016-04",
+   "month_name": "April",
+   "units": 1501871.0,
+   "days_open": 30,
+   "units_per_day": 50062.0,
+   "items_on_promotion": 5731
+  },
+  {
+   "year_month": "2016-05",
+   "month_name": "May",
+   "units": 1348533.0,
+   "days_open": 31,
+   "units_per_day": 43501.0,
+   "items_on_promotion": 6359
+  },
+  {
+   "year_month": "2016-06",
+   "month_name": "June",
+   "units": 1221173.0,
+   "days_open": 30,
+   "units_per_day": 40706.0,
+   "items_on_promotion": 7878
+  },
+  {
+   "year_month": "2016-07",
+   "month_name": "July",
+   "units": 1281784.0,
+   "days_open": 31,
+   "units_per_day": 41348.0,
+   "items_on_promotion": 6580
+  },
+  {
+   "year_month": "2016-08",
+   "month_name": "August",
+   "units": 1249068.0,
+   "days_open": 31,
+   "units_per_day": 40293.0,
+   "items_on_promotion": 7116
+  },
+  {
+   "year_month": "2016-09",
+   "month_name": "September",
+   "units": 1298879.0,
+   "days_open": 30,
+   "units_per_day": 43296.0,
+   "items_on_promotion": 7820
+  },
+  {
+   "year_month": "2016-10",
+   "month_name": "October",
+   "units": 1434803.0,
+   "days_open": 31,
+   "units_per_day": 46284.0,
+   "items_on_promotion": 9270
+  },
+  {
+   "year_month": "2016-11",
+   "month_name": "November",
+   "units": 1497556.0,
+   "days_open": 30,
+   "units_per_day": 49919.0,
+   "items_on_promotion": 10968
+  },
+  {
+   "year_month": "2016-12",
+   "month_name": "December",
+   "units": 1633582.0,
+   "days_open": 30,
+   "units_per_day": 54453.0,
+   "items_on_promotion": 13661
+  }
+ ],
+ "drill_day_april": [
+  {
+   "date_value": "2016-04-01T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 43285.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-02T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 69736.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-03T00:00:00.000",
+   "day_of_week": "Sunday",
+   "iso_dow": 7,
+   "units": 78539.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-04T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 38743.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-05T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 34997.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-06T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 42981.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-07T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 28824.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-08T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 38593.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-09T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 59405.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-10T00:00:00.000",
+   "day_of_week": "Sunday",
+   "iso_dow": 7,
+   "units": 63941.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-11T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 35367.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-12T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 32050.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-13T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 41776.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-14T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 30965.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-15T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 35547.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-04-16T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 47282.0,
+   "national_event": "Terremoto Manabi"
+  },
+  {
+   "date_value": "2016-04-17T00:00:00.000",
+   "day_of_week": "Sunday",
+   "iso_dow": 7,
+   "units": 90558.0,
+   "national_event": "Terremoto Manabi+1"
+  },
+  {
+   "date_value": "2016-04-18T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 77976.0,
+   "national_event": "Terremoto Manabi+2"
+  },
+  {
+   "date_value": "2016-04-19T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 70521.0,
+   "national_event": "Terremoto Manabi+3"
+  },
+  {
+   "date_value": "2016-04-20T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 67093.0,
+   "national_event": "Terremoto Manabi+4"
+  },
+  {
+   "date_value": "2016-04-21T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 48725.0,
+   "national_event": "Terremoto Manabi+5"
+  },
+  {
+   "date_value": "2016-04-22T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 47218.0,
+   "national_event": "Terremoto Manabi+6"
+  },
+  {
+   "date_value": "2016-04-23T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 63607.0,
+   "national_event": "Terremoto Manabi+7"
+  },
+  {
+   "date_value": "2016-04-24T00:00:00.000",
+   "day_of_week": "Sunday",
+   "iso_dow": 7,
+   "units": 63113.0,
+   "national_event": "Terremoto Manabi+8"
+  },
+  {
+   "date_value": "2016-04-25T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 34551.0,
+   "national_event": "Terremoto Manabi+9"
+  },
+  {
+   "date_value": "2016-04-26T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 32165.0,
+   "national_event": "Terremoto Manabi+10"
+  },
+  {
+   "date_value": "2016-04-27T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 42647.0,
+   "national_event": "Terremoto Manabi+11"
+  },
+  {
+   "date_value": "2016-04-28T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 28033.0,
+   "national_event": "Terremoto Manabi+12"
+  },
+  {
+   "date_value": "2016-04-29T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 41261.0,
+   "national_event": "Terremoto Manabi+13"
+  },
+  {
+   "date_value": "2016-04-30T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 72372.0,
+   "national_event": "Terremoto Manabi+14"
+  }
+ ],
+ "drill_day_december": [
+  {
+   "date_value": "2016-12-01T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 40360.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-02T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 49924.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-03T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 60689.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-04T00:00:00.000",
+   "day_of_week": "Sunday",
+   "iso_dow": 7,
+   "units": 74990.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-05T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 42272.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-06T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 59485.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-07T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 52736.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-08T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 39610.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-09T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 50765.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-10T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 55596.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-11T00:00:00.000",
+   "day_of_week": "Sunday",
+   "iso_dow": 7,
+   "units": 66154.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-12T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 47792.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-13T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 41619.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-14T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 56274.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-15T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 41597.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-16T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 51178.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-17T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 69096.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-18T00:00:00.000",
+   "day_of_week": "Sunday",
+   "iso_dow": 7,
+   "units": 78847.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-19T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 54399.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-20T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 56565.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-21T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 68210.0,
+   "national_event": "Navidad-4"
+  },
+  {
+   "date_value": "2016-12-22T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 58211.0,
+   "national_event": "Navidad-3"
+  },
+  {
+   "date_value": "2016-12-23T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 63376.0,
+   "national_event": "Navidad-2"
+  },
+  {
+   "date_value": "2016-12-24T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 53828.0,
+   "national_event": "Navidad-1"
+  },
+  {
+   "date_value": "2016-12-26T00:00:00.000",
+   "day_of_week": "Monday",
+   "iso_dow": 1,
+   "units": 57690.0,
+   "national_event": "Navidad+1"
+  },
+  {
+   "date_value": "2016-12-27T00:00:00.000",
+   "day_of_week": "Tuesday",
+   "iso_dow": 2,
+   "units": 39637.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-28T00:00:00.000",
+   "day_of_week": "Wednesday",
+   "iso_dow": 3,
+   "units": 49209.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-29T00:00:00.000",
+   "day_of_week": "Thursday",
+   "iso_dow": 4,
+   "units": 42237.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-30T00:00:00.000",
+   "day_of_week": "Friday",
+   "iso_dow": 5,
+   "units": 59994.0,
+   "national_event": null
+  },
+  {
+   "date_value": "2016-12-31T00:00:00.000",
+   "day_of_week": "Saturday",
+   "iso_dow": 6,
+   "units": 51242.0,
+   "national_event": "Primer dia del ano-1"
+  }
+ ],
+ "drill_family_quake_day": [
+  {
+   "department": "Groceries and drinks",
+   "family": "GROCERY I",
+   "units_17_april": 29670.0,
+   "avg_other_sundays": 16819.0,
+   "extra": 12851.0
+  },
+  {
+   "department": "Groceries and drinks",
+   "family": "BEVERAGES",
+   "units_17_april": 25413.0,
+   "avg_other_sundays": 16800.0,
+   "extra": 8613.0
+  },
+  {
+   "department": "Household",
+   "family": "HOME CARE",
+   "units_17_april": 1399.0,
+   "avg_other_sundays": 1117.0,
+   "extra": 282.0
+  },
+  {
+   "department": "Personal care and clothing",
+   "family": "PERSONAL CARE",
+   "units_17_april": 1307.0,
+   "avg_other_sundays": 1102.0,
+   "extra": 205.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "EGGS",
+   "units_17_april": 1125.0,
+   "avg_other_sundays": 1008.0,
+   "extra": 117.0
+  },
+  {
+   "department": "Household",
+   "family": "HOME AND KITCHEN II",
+   "units_17_april": 285.0,
+   "avg_other_sundays": 179.0,
+   "extra": 106.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "BREAD/BAKERY",
+   "units_17_april": 2679.0,
+   "avg_other_sundays": 2582.0,
+   "extra": 97.0
+  },
+  {
+   "department": "Household",
+   "family": "CLEANING",
+   "units_17_april": 3857.0,
+   "avg_other_sundays": 3763.0,
+   "extra": 94.0
+  },
+  {
+   "department": "Books, school and leisure",
+   "family": "PLAYERS AND ELECTRONICS",
+   "units_17_april": 156.0,
+   "avg_other_sundays": 65.0,
+   "extra": 91.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "POULTRY",
+   "units_17_april": 2057.0,
+   "avg_other_sundays": 1976.0,
+   "extra": 81.0
+  },
+  {
+   "department": "Household",
+   "family": "HARDWARE",
+   "units_17_april": 20.0,
+   "avg_other_sundays": 7.0,
+   "extra": 13.0
+  },
+  {
+   "department": "Household",
+   "family": "PET SUPPLIES",
+   "units_17_april": 73.0,
+   "avg_other_sundays": 68.0,
+   "extra": 5.0
+  },
+  {
+   "department": "Personal care and clothing",
+   "family": "LINGERIE",
+   "units_17_april": 31.0,
+   "avg_other_sundays": 27.0,
+   "extra": 4.0
+  },
+  {
+   "department": "Books, school and leisure",
+   "family": "BOOKS",
+   "units_17_april": 0.0,
+   "avg_other_sundays": 0.0,
+   "extra": 0.0
+  },
+  {
+   "department": "Groceries and drinks",
+   "family": "LIQUOR,WINE,BEER",
+   "units_17_april": 0.0,
+   "avg_other_sundays": 0.0,
+   "extra": 0.0
+  },
+  {
+   "department": "Personal care and clothing",
+   "family": "BABY CARE",
+   "units_17_april": 0.0,
+   "avg_other_sundays": 0.0,
+   "extra": 0.0
+  },
+  {
+   "department": "Personal care and clothing",
+   "family": "BEAUTY",
+   "units_17_april": 22.0,
+   "avg_other_sundays": 23.0,
+   "extra": -1.0
+  },
+  {
+   "department": "Personal care and clothing",
+   "family": "LADIESWEAR",
+   "units_17_april": 53.0,
+   "avg_other_sundays": 55.0,
+   "extra": -2.0
+  },
+  {
+   "department": "Books, school and leisure",
+   "family": "SCHOOL AND OFFICE SUPPLIES",
+   "units_17_april": 28.0,
+   "avg_other_sundays": 32.0,
+   "extra": -4.0
+  },
+  {
+   "department": "Household",
+   "family": "HOME APPLIANCES",
+   "units_17_april": 0.0,
+   "avg_other_sundays": 5.0,
+   "extra": -5.0
+  },
+  {
+   "department": "Books, school and leisure",
+   "family": "MAGAZINES",
+   "units_17_april": 38.0,
+   "avg_other_sundays": 44.0,
+   "extra": -6.0
+  },
+  {
+   "department": "Household",
+   "family": "LAWN AND GARDEN",
+   "units_17_april": 11.0,
+   "avg_other_sundays": 17.0,
+   "extra": -6.0
+  },
+  {
+   "department": "Books, school and leisure",
+   "family": "CELEBRATION",
+   "units_17_april": 15.0,
+   "avg_other_sundays": 22.0,
+   "extra": -7.0
+  },
+  {
+   "department": "Household",
+   "family": "AUTOMOTIVE",
+   "units_17_april": 13.0,
+   "avg_other_sundays": 22.0,
+   "extra": -9.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "FROZEN FOODS",
+   "units_17_april": 639.0,
+   "avg_other_sundays": 657.0,
+   "extra": -18.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "DAIRY",
+   "units_17_april": 4485.0,
+   "avg_other_sundays": 4514.0,
+   "extra": -29.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "MEATS",
+   "units_17_april": 1245.0,
+   "avg_other_sundays": 1277.0,
+   "extra": -32.0
+  },
+  {
+   "department": "Groceries and drinks",
+   "family": "GROCERY II",
+   "units_17_april": 60.0,
+   "avg_other_sundays": 95.0,
+   "extra": -35.0
+  },
+  {
+   "department": "Household",
+   "family": "HOME AND KITCHEN I",
+   "units_17_april": 58.0,
+   "avg_other_sundays": 97.0,
+   "extra": -39.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "SEAFOOD",
+   "units_17_april": 162.0,
+   "avg_other_sundays": 203.0,
+   "extra": -41.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "PREPARED FOODS",
+   "units_17_april": 663.0,
+   "avg_other_sundays": 704.0,
+   "extra": -41.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "DELI",
+   "units_17_april": 898.0,
+   "avg_other_sundays": 963.0,
+   "extra": -65.0
+  },
+  {
+   "department": "Fresh and chilled food",
+   "family": "PRODUCE",
+   "units_17_april": 14096.0,
+   "avg_other_sundays": 14287.0,
+   "extra": -191.0
+  }
+ ],
+ "april_quake_days_units": 306148.0,
+ "april_units_if_normal": 1372062.0,
+ "rollup_quarter": [
+  {
+   "year": 2013.0,
+   "quarter": 1.0,
+   "quarter_label": "2013-Q1",
+   "units": 31415082.0,
+   "days": 90,
+   "stores": 46,
+   "units_per_day": 349056.0,
+   "gap_family_days": 1068.0
+  },
+  {
+   "year": 2013.0,
+   "quarter": 2.0,
+   "quarter_label": "2013-Q2",
+   "units": 34280513.0,
+   "days": 91,
+   "stores": 47,
+   "units_per_day": 376709.0,
+   "gap_family_days": 1014.0
+  },
+  {
+   "year": 2013.0,
+   "quarter": 3.0,
+   "quarter_label": "2013-Q3",
+   "units": 34788123.0,
+   "days": 92,
+   "stores": 47,
+   "units_per_day": 378132.0,
+   "gap_family_days": 1025.0
+  },
+  {
+   "year": 2013.0,
+   "quarter": 4.0,
+   "quarter_label": "2013-Q4",
+   "units": 39935297.0,
+   "days": 91,
+   "stores": 47,
+   "units_per_day": 438849.0,
+   "gap_family_days": 1014.0
+  },
+  {
+   "year": 2013.0,
+   "quarter": null,
+   "quarter_label": null,
+   "units": 140419014.0,
+   "days": 364,
+   "stores": 47,
+   "units_per_day": 385767.0,
+   "gap_family_days": null
+  },
+  {
+   "year": 2014.0,
+   "quarter": 1.0,
+   "quarter_label": "2014-Q1",
+   "units": 51315577.0,
+   "days": 90,
+   "stores": 47,
+   "units_per_day": 570173.0,
+   "gap_family_days": 420.0
+  },
+  {
+   "year": 2014.0,
+   "quarter": 2.0,
+   "quarter_label": "2014-Q2",
+   "units": 39560994.0,
+   "days": 91,
+   "stores": 48,
+   "units_per_day": 434736.0,
+   "gap_family_days": 1014.0
+  },
+  {
+   "year": 2014.0,
+   "quarter": 3.0,
+   "quarter_label": "2014-Q3",
+   "units": 53329484.0,
+   "days": 92,
+   "stores": 48,
+   "units_per_day": 579668.0,
+   "gap_family_days": 417.0
+  },
+  {
+   "year": 2014.0,
+   "quarter": 4.0,
+   "quarter_label": "2014-Q4",
+   "units": 65268191.0,
+   "days": 91,
+   "stores": 48,
+   "units_per_day": 717233.0,
+   "gap_family_days": 146.0
+  },
+  {
+   "year": 2014.0,
+   "quarter": null,
+   "quarter_label": null,
+   "units": 209474246.0,
+   "days": 364,
+   "stores": 48,
+   "units_per_day": 575479.0,
+   "gap_family_days": null
+  },
+  {
+   "year": 2015.0,
+   "quarter": 1.0,
+   "quarter_label": "2015-Q1",
+   "units": 44237925.0,
+   "days": 90,
+   "stores": 50,
+   "units_per_day": 491533.0,
+   "gap_family_days": 813.0
+  },
+  {
+   "year": 2015.0,
+   "quarter": 2.0,
+   "quarter_label": "2015-Q2",
+   "units": 54300797.0,
+   "days": 91,
+   "stores": 50,
+   "units_per_day": 596712.0,
+   "gap_family_days": 499.0
+  },
+  {
+   "year": 2015.0,
+   "quarter": 3.0,
+   "quarter_label": "2015-Q3",
+   "units": 68414176.0,
+   "days": 92,
+   "stores": 52,
+   "units_per_day": 743632.0,
+   "gap_family_days": 123.0
+  },
+  {
+   "year": 2015.0,
+   "quarter": 4.0,
+   "quarter_label": "2015-Q4",
+   "units": 73927203.0,
+   "days": 91,
+   "stores": 53,
+   "units_per_day": 812387.0,
+   "gap_family_days": 148.0
+  },
+  {
+   "year": 2015.0,
+   "quarter": null,
+   "quarter_label": null,
+   "units": 240880101.0,
+   "days": 364,
+   "stores": 53,
+   "units_per_day": 661759.0,
+   "gap_family_days": null
+  },
+  {
+   "year": 2016.0,
+   "quarter": 1.0,
+   "quarter_label": "2016-Q1",
+   "units": 69056995.0,
+   "days": 91,
+   "stores": 53,
+   "units_per_day": 758868.0,
+   "gap_family_days": 103.0
+  },
+  {
+   "year": 2016.0,
+   "quarter": 2.0,
+   "quarter_label": "2016-Q2",
+   "units": 72951676.0,
+   "days": 91,
+   "stores": 53,
+   "units_per_day": 801667.0,
+   "gap_family_days": 98.0
+  },
+  {
+   "year": 2016.0,
+   "quarter": 3.0,
+   "quarter_label": "2016-Q3",
+   "units": 68332535.0,
+   "days": 92,
+   "stores": 53,
+   "units_per_day": 742745.0,
+   "gap_family_days": 92.0
+  },
+  {
+   "year": 2016.0,
+   "quarter": 4.0,
+   "quarter_label": "2016-Q4",
+   "units": 78313318.0,
+   "days": 91,
+   "stores": 53,
+   "units_per_day": 860586.0,
+   "gap_family_days": 8.0
+  },
+  {
+   "year": 2016.0,
+   "quarter": null,
+   "quarter_label": null,
+   "units": 288654523.0,
+   "days": 365,
+   "stores": 53,
+   "units_per_day": 790834.0,
+   "gap_family_days": null
+  },
+  {
+   "year": 2017.0,
+   "quarter": 1.0,
+   "quarter_label": "2017-Q1",
+   "units": 76282290.0,
+   "days": 90,
+   "stores": 53,
+   "units_per_day": 847581.0,
+   "gap_family_days": 2.0
+  },
+  {
+   "year": 2017.0,
+   "quarter": 2.0,
+   "quarter_label": "2017-Q2",
+   "units": 78489978.0,
+   "days": 91,
+   "stores": 54,
+   "units_per_day": 862527.0,
+   "gap_family_days": 7.0
+  },
+  {
+   "year": 2017.0,
+   "quarter": 3.0,
+   "quarter_label": "2017-Q3",
+   "units": 39444801.0,
+   "days": 46,
+   "stores": 54,
+   "units_per_day": 857496.0,
+   "gap_family_days": 18.0
+  },
+  {
+   "year": 2017.0,
+   "quarter": null,
+   "quarter_label": null,
+   "units": 194217068.0,
+   "days": 227,
+   "stores": 54,
+   "units_per_day": 855582.0,
+   "gap_family_days": null
+  },
+  {
+   "year": null,
+   "quarter": null,
+   "quarter_label": null,
+   "units": 1073644952.0,
+   "days": 1684,
+   "stores": 54,
+   "units_per_day": 637556.0,
+   "gap_family_days": null
+  }
+ ],
+ "rollup_like_for_like": [
+  {
+   "quarter_label": "2015-Q3",
+   "units": 66884236.0,
+   "days": 92,
+   "units_per_day": 727003.0,
+   "change_vs_last_quarter_pct": null,
+   "change_vs_same_quarter_last_year_pct": null,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2015-Q4",
+   "units": 71231778.0,
+   "days": 91,
+   "units_per_day": 782767.0,
+   "change_vs_last_quarter_pct": 7.7,
+   "change_vs_same_quarter_last_year_pct": null,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2016-Q1",
+   "units": 66631898.0,
+   "days": 91,
+   "units_per_day": 732219.0,
+   "change_vs_last_quarter_pct": -6.5,
+   "change_vs_same_quarter_last_year_pct": null,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2016-Q2",
+   "units": 70376510.0,
+   "days": 91,
+   "units_per_day": 773368.0,
+   "change_vs_last_quarter_pct": 5.6,
+   "change_vs_same_quarter_last_year_pct": null,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2016-Q3",
+   "units": 65759392.0,
+   "days": 92,
+   "units_per_day": 714776.0,
+   "change_vs_last_quarter_pct": -7.6,
+   "change_vs_same_quarter_last_year_pct": -1.7,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2016-Q4",
+   "units": 75383368.0,
+   "days": 91,
+   "units_per_day": 828389.0,
+   "change_vs_last_quarter_pct": 15.9,
+   "change_vs_same_quarter_last_year_pct": 5.8,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2017-Q1",
+   "units": 73349663.0,
+   "days": 90,
+   "units_per_day": 814996.0,
+   "change_vs_last_quarter_pct": -1.6,
+   "change_vs_same_quarter_last_year_pct": 11.3,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2017-Q2",
+   "units": 73801479.0,
+   "days": 91,
+   "units_per_day": 811005.0,
+   "change_vs_last_quarter_pct": -0.5,
+   "change_vs_same_quarter_last_year_pct": 4.9,
+   "stores": 50
+  },
+  {
+   "quarter_label": "2017-Q3",
+   "units": 36807001.0,
+   "days": 46,
+   "units_per_day": 800152.0,
+   "change_vs_last_quarter_pct": -1.3,
+   "change_vs_same_quarter_last_year_pct": 11.9,
+   "stores": 50
+  }
+ ],
+ "rollup_department": {
+  "Books, school and leisure": {
+   "2015-Q3": 1758.0,
+   "2015-Q4": 1841.0,
+   "2016-Q1": 1575.0,
+   "2016-Q2": 1792.0,
+   "2016-Q3": 1957.0,
+   "2016-Q4": 1901.0,
+   "2017-Q1": 1776.0,
+   "2017-Q2": 2041.0,
+   "2017-Q3": 2874.0
+  },
+  "Fresh and chilled food": {
+   "2015-Q3": 259659.0,
+   "2015-Q4": 276359.0,
+   "2016-Q1": 264528.0,
+   "2016-Q2": 267974.0,
+   "2016-Q3": 255315.0,
+   "2016-Q4": 287308.0,
+   "2017-Q1": 283250.0,
+   "2017-Q2": 276247.0,
+   "2017-Q3": 267746.0
+  },
+  "Groceries and drinks": {
+   "2015-Q3": 370250.0,
+   "2015-Q4": 407236.0,
+   "2016-Q1": 373130.0,
+   "2016-Q2": 405994.0,
+   "2016-Q3": 366626.0,
+   "2016-Q4": 438269.0,
+   "2017-Q1": 426773.0,
+   "2017-Q2": 430710.0,
+   "2017-Q3": 424861.0
+  },
+  "Household": {
+   "2015-Q3": 78585.0,
+   "2015-Q4": 80181.0,
+   "2016-Q1": 75898.0,
+   "2016-Q2": 79148.0,
+   "2016-Q3": 74811.0,
+   "2016-Q4": 83103.0,
+   "2017-Q1": 84411.0,
+   "2017-Q2": 84363.0,
+   "2017-Q3": 87160.0
+  },
+  "Personal care and clothing": {
+   "2015-Q3": 16751.0,
+   "2015-Q4": 17150.0,
+   "2016-Q1": 17087.0,
+   "2016-Q2": 18460.0,
+   "2016-Q3": 16066.0,
+   "2016-Q4": 17808.0,
+   "2017-Q1": 18786.0,
+   "2017-Q2": 17643.0,
+   "2017-Q3": 17511.0
+  }
+ },
+ "pandas_matches_sql": true
+}

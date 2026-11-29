@@ -1,0 +1,1521 @@
+{
+ "clinics": [
+  {
+   "clinic_id": "C01",
+   "clinic_name": "Kisumu Central Clinic 1",
+   "sub_county": "Kisumu Central",
+   "setting": "Urban",
+   "base_visits": 66
+  },
+  {
+   "clinic_id": "C02",
+   "clinic_name": "Kisumu Central Clinic 2",
+   "sub_county": "Kisumu Central",
+   "setting": "Urban",
+   "base_visits": 66
+  },
+  {
+   "clinic_id": "C03",
+   "clinic_name": "Kisumu East Clinic 1",
+   "sub_county": "Kisumu East",
+   "setting": "Peri-urban",
+   "base_visits": 42
+  },
+  {
+   "clinic_id": "C04",
+   "clinic_name": "Kisumu East Clinic 2",
+   "sub_county": "Kisumu East",
+   "setting": "Peri-urban",
+   "base_visits": 30
+  },
+  {
+   "clinic_id": "C05",
+   "clinic_name": "Kisumu West Clinic 1",
+   "sub_county": "Kisumu West",
+   "setting": "Peri-urban",
+   "base_visits": 46
+  },
+  {
+   "clinic_id": "C06",
+   "clinic_name": "Kisumu West Clinic 2",
+   "sub_county": "Kisumu West",
+   "setting": "Peri-urban",
+   "base_visits": 47
+  },
+  {
+   "clinic_id": "C07",
+   "clinic_name": "Seme Clinic 1",
+   "sub_county": "Seme",
+   "setting": "Rural lakeside",
+   "base_visits": 44
+  },
+  {
+   "clinic_id": "C08",
+   "clinic_name": "Seme Clinic 2",
+   "sub_county": "Seme",
+   "setting": "Rural lakeside",
+   "base_visits": 32
+  },
+  {
+   "clinic_id": "C09",
+   "clinic_name": "Nyando Clinic 1",
+   "sub_county": "Nyando",
+   "setting": "Rural lowland",
+   "base_visits": 32
+  },
+  {
+   "clinic_id": "C10",
+   "clinic_name": "Nyando Clinic 2",
+   "sub_county": "Nyando",
+   "setting": "Rural lowland",
+   "base_visits": 46
+  },
+  {
+   "clinic_id": "C11",
+   "clinic_name": "Muhoroni Clinic 1",
+   "sub_county": "Muhoroni",
+   "setting": "Rural lowland",
+   "base_visits": 40
+  },
+  {
+   "clinic_id": "C12",
+   "clinic_name": "Muhoroni Clinic 2",
+   "sub_county": "Muhoroni",
+   "setting": "Rural lowland",
+   "base_visits": 47
+  },
+  {
+   "clinic_id": "C13",
+   "clinic_name": "Nyakach Clinic 1",
+   "sub_county": "Nyakach",
+   "setting": "Rural lakeside",
+   "base_visits": 31
+  },
+  {
+   "clinic_id": "C14",
+   "clinic_name": "Nyakach Clinic 2",
+   "sub_county": "Nyakach",
+   "setting": "Rural lakeside",
+   "base_visits": 31
+  }
+ ],
+ "visits": 110079,
+ "people_seen": 58955,
+ "stock_rows_weekly": 3640,
+ "pca_variance": [
+  0.2201,
+  0.1101,
+  0.0777,
+  0.072,
+  0.07,
+  0.0655
+ ],
+ "pca_cumulative": [
+  0.2201,
+  0.3302,
+  0.4078,
+  0.4798,
+  0.5498,
+  0.6153
+ ],
+ "pca_components_kept": 2,
+ "loadings": {
+  "PC1": {
+   "Malaria": 0.509,
+   "Diarrhoea": 0.27,
+   "Typhoid": 0.122,
+   "URTI": -0.229,
+   "Pneumonia": -0.135,
+   "Asthma": -0.149,
+   "Hypertension": -0.4,
+   "Diabetes": -0.362,
+   "UTI": -0.22,
+   "Skin infection": -0.147,
+   "Injury": -0.19,
+   "Eye infection": -0.153,
+   "Intestinal worms": -0.177,
+   "Dental": -0.158,
+   "Other": -0.287
+  },
+  "PC2": {
+   "Malaria": 0.077,
+   "Diarrhoea": -0.342,
+   "Typhoid": -0.157,
+   "URTI": 0.525,
+   "Pneumonia": 0.508,
+   "Asthma": 0.247,
+   "Hypertension": -0.101,
+   "Diabetes": -0.07,
+   "UTI": -0.17,
+   "Skin infection": -0.216,
+   "Injury": -0.06,
+   "Eye infection": -0.163,
+   "Intestinal worms": -0.28,
+   "Dental": -0.15,
+   "Other": -0.187
+  },
+  "PC3": {
+   "Malaria": 0.148,
+   "Diarrhoea": -0.24,
+   "Typhoid": -0.521,
+   "URTI": -0.02,
+   "Pneumonia": -0.106,
+   "Asthma": -0.156,
+   "Hypertension": -0.189,
+   "Diabetes": -0.152,
+   "UTI": -0.09,
+   "Skin infection": 0.574,
+   "Injury": 0.277,
+   "Eye infection": 0.103,
+   "Intestinal worms": -0.258,
+   "Dental": 0.25,
+   "Other": -0.027
+  }
+ },
+ "size": {
+  "raw_rows": 110079,
+  "raw_columns": 10,
+  "raw_mb": 46.1,
+  "reduced_rows": 364,
+  "reduced_columns": 30,
+  "reduced_mb": 0.179,
+  "reduction_pct": 99.61
+ },
+ "rollup_month": [
+  {
+   "month": "2025-01",
+   "sub_county": "All",
+   "clinic_weeks": 56.0,
+   "visits": 15072.0,
+   "malaria_cases": 1907.0,
+   "AL_dispensed": 1907.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "rain_mm": 406.8258702294,
+   "malaria_per_clinic_week": 34.1,
+   "malaria_per_100_visits": 12.7,
+   "AL_unmet_pct": 0.0
+  },
+  {
+   "month": "2025-02",
+   "sub_county": "All",
+   "clinic_weeks": 56.0,
+   "visits": 15174.0,
+   "malaria_cases": 2169.0,
+   "AL_dispensed": 2169.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "rain_mm": 459.0890196167,
+   "malaria_per_clinic_week": 38.7,
+   "malaria_per_100_visits": 14.3,
+   "AL_unmet_pct": 0.0
+  },
+  {
+   "month": "2025-03",
+   "sub_county": "All",
+   "clinic_weeks": 70.0,
+   "visits": 19507.0,
+   "malaria_cases": 2761.0,
+   "AL_dispensed": 2761.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "rain_mm": 1534.6715546452,
+   "malaria_per_clinic_week": 39.4,
+   "malaria_per_100_visits": 14.2,
+   "AL_unmet_pct": 0.0
+  },
+  {
+   "month": "2025-04",
+   "sub_county": "All",
+   "clinic_weeks": 56.0,
+   "visits": 16319.0,
+   "malaria_cases": 2862.0,
+   "AL_dispensed": 2862.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "rain_mm": 3277.7860397969,
+   "malaria_per_clinic_week": 51.1,
+   "malaria_per_100_visits": 17.5,
+   "AL_unmet_pct": 0.0
+  },
+  {
+   "month": "2025-05",
+   "sub_county": "All",
+   "clinic_weeks": 56.0,
+   "visits": 19779.0,
+   "malaria_cases": 4711.0,
+   "AL_dispensed": 4220.0,
+   "AL_unmet": 491.0,
+   "AL_stockout_days": 44.0,
+   "rain_mm": 2816.9444101434,
+   "malaria_per_clinic_week": 84.1,
+   "malaria_per_100_visits": 23.8,
+   "AL_unmet_pct": 10.4
+  },
+  {
+   "month": "2025-06",
+   "sub_county": "All",
+   "clinic_weeks": 70.0,
+   "visits": 24228.0,
+   "malaria_cases": 5077.0,
+   "AL_dispensed": 4967.0,
+   "AL_unmet": 110.0,
+   "AL_stockout_days": 19.0,
+   "rain_mm": 1094.2797810671,
+   "malaria_per_clinic_week": 72.5,
+   "malaria_per_100_visits": 21.0,
+   "AL_unmet_pct": 2.2
+  }
+ ],
+ "slice_malaria": {
+  "2025-01": {
+   "Kisumu Central": 226.0,
+   "Kisumu East": 197.0,
+   "Kisumu West": 308.0,
+   "Muhoroni": 292.0,
+   "Nyakach": 240.0,
+   "Nyando": 391.0,
+   "Seme": 253.0
+  },
+  "2025-02": {
+   "Kisumu Central": 249.0,
+   "Kisumu East": 188.0,
+   "Kisumu West": 297.0,
+   "Muhoroni": 387.0,
+   "Nyakach": 300.0,
+   "Nyando": 417.0,
+   "Seme": 331.0
+  },
+  "2025-03": {
+   "Kisumu Central": 278.0,
+   "Kisumu East": 267.0,
+   "Kisumu West": 401.0,
+   "Muhoroni": 470.0,
+   "Nyakach": 340.0,
+   "Nyando": 591.0,
+   "Seme": 414.0
+  },
+  "2025-04": {
+   "Kisumu Central": 324.0,
+   "Kisumu East": 298.0,
+   "Kisumu West": 442.0,
+   "Muhoroni": 500.0,
+   "Nyakach": 361.0,
+   "Nyando": 522.0,
+   "Seme": 415.0
+  },
+  "2025-05": {
+   "Kisumu Central": 415.0,
+   "Kisumu East": 415.0,
+   "Kisumu West": 736.0,
+   "Muhoroni": 845.0,
+   "Nyakach": 476.0,
+   "Nyando": 1080.0,
+   "Seme": 744.0
+  },
+  "2025-06": {
+   "Kisumu Central": 491.0,
+   "Kisumu East": 495.0,
+   "Kisumu West": 777.0,
+   "Muhoroni": 837.0,
+   "Nyakach": 720.0,
+   "Nyando": 978.0,
+   "Seme": 779.0
+  }
+ },
+ "slice_malaria_per_week": {
+  "2025-01": {
+   "Kisumu Central": 56.0,
+   "Kisumu East": 49.0,
+   "Kisumu West": 77.0,
+   "Muhoroni": 73.0,
+   "Nyakach": 60.0,
+   "Nyando": 98.0,
+   "Seme": 63.0
+  },
+  "2025-02": {
+   "Kisumu Central": 62.0,
+   "Kisumu East": 47.0,
+   "Kisumu West": 74.0,
+   "Muhoroni": 97.0,
+   "Nyakach": 75.0,
+   "Nyando": 104.0,
+   "Seme": 83.0
+  },
+  "2025-03": {
+   "Kisumu Central": 56.0,
+   "Kisumu East": 53.0,
+   "Kisumu West": 80.0,
+   "Muhoroni": 94.0,
+   "Nyakach": 68.0,
+   "Nyando": 118.0,
+   "Seme": 83.0
+  },
+  "2025-04": {
+   "Kisumu Central": 81.0,
+   "Kisumu East": 74.0,
+   "Kisumu West": 110.0,
+   "Muhoroni": 125.0,
+   "Nyakach": 90.0,
+   "Nyando": 130.0,
+   "Seme": 104.0
+  },
+  "2025-05": {
+   "Kisumu Central": 104.0,
+   "Kisumu East": 104.0,
+   "Kisumu West": 184.0,
+   "Muhoroni": 211.0,
+   "Nyakach": 119.0,
+   "Nyando": 270.0,
+   "Seme": 186.0
+  },
+  "2025-06": {
+   "Kisumu Central": 98.0,
+   "Kisumu East": 99.0,
+   "Kisumu West": 155.0,
+   "Muhoroni": 167.0,
+   "Nyakach": 144.0,
+   "Nyando": 196.0,
+   "Seme": 156.0
+  }
+ },
+ "weeks_in_month": {
+  "2025-01": 4,
+  "2025-02": 4,
+  "2025-03": 5,
+  "2025-04": 4,
+  "2025-05": 4,
+  "2025-06": 5
+ },
+ "slice_al_stockout": {
+  "2025-01": {
+   "Kisumu Central": 0.0,
+   "Kisumu East": 0.0,
+   "Kisumu West": 0.0,
+   "Muhoroni": 0.0,
+   "Nyakach": 0.0,
+   "Nyando": 0.0,
+   "Seme": 0.0
+  },
+  "2025-02": {
+   "Kisumu Central": 0.0,
+   "Kisumu East": 0.0,
+   "Kisumu West": 0.0,
+   "Muhoroni": 0.0,
+   "Nyakach": 0.0,
+   "Nyando": 0.0,
+   "Seme": 0.0
+  },
+  "2025-03": {
+   "Kisumu Central": 0.0,
+   "Kisumu East": 0.0,
+   "Kisumu West": 0.0,
+   "Muhoroni": 0.0,
+   "Nyakach": 0.0,
+   "Nyando": 0.0,
+   "Seme": 0.0
+  },
+  "2025-04": {
+   "Kisumu Central": 0.0,
+   "Kisumu East": 0.0,
+   "Kisumu West": 0.0,
+   "Muhoroni": 0.0,
+   "Nyakach": 0.0,
+   "Nyando": 0.0,
+   "Seme": 0.0
+  },
+  "2025-05": {
+   "Kisumu Central": 0.0,
+   "Kisumu East": 4.0,
+   "Kisumu West": 10.0,
+   "Muhoroni": 4.0,
+   "Nyakach": 0.0,
+   "Nyando": 19.0,
+   "Seme": 7.0
+  },
+  "2025-06": {
+   "Kisumu Central": 1.0,
+   "Kisumu East": 5.0,
+   "Kisumu West": 0.0,
+   "Muhoroni": 3.0,
+   "Nyakach": 10.0,
+   "Nyando": 0.0,
+   "Seme": 0.0
+  }
+ },
+ "dice": [
+  {
+   "sub_county": "Muhoroni",
+   "month": "2025-04",
+   "malaria_cases": 500,
+   "AL_dispensed": 500.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "sub_county": "Muhoroni",
+   "month": "2025-05",
+   "malaria_cases": 845,
+   "AL_dispensed": 802.0,
+   "AL_unmet": 43.0,
+   "AL_stockout_days": 4.0
+  },
+  {
+   "sub_county": "Muhoroni",
+   "month": "2025-06",
+   "malaria_cases": 837,
+   "AL_dispensed": 824.0,
+   "AL_unmet": 13.0,
+   "AL_stockout_days": 3.0
+  },
+  {
+   "sub_county": "Nyakach",
+   "month": "2025-04",
+   "malaria_cases": 361,
+   "AL_dispensed": 361.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "sub_county": "Nyakach",
+   "month": "2025-05",
+   "malaria_cases": 476,
+   "AL_dispensed": 476.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "sub_county": "Nyakach",
+   "month": "2025-06",
+   "malaria_cases": 720,
+   "AL_dispensed": 641.0,
+   "AL_unmet": 79.0,
+   "AL_stockout_days": 10.0
+  },
+  {
+   "sub_county": "Nyando",
+   "month": "2025-04",
+   "malaria_cases": 522,
+   "AL_dispensed": 522.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "sub_county": "Nyando",
+   "month": "2025-05",
+   "malaria_cases": 1080,
+   "AL_dispensed": 856.0,
+   "AL_unmet": 224.0,
+   "AL_stockout_days": 19.0
+  },
+  {
+   "sub_county": "Nyando",
+   "month": "2025-06",
+   "malaria_cases": 978,
+   "AL_dispensed": 978.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  }
+ ],
+ "drill_nyando": [
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-01-06T00:00:00.000",
+   "rain_mm": 5.5267367484,
+   "malaria_cases": 45,
+   "AL_dispensed": 45.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-01-13T00:00:00.000",
+   "rain_mm": 7.2919596357,
+   "malaria_cases": 54,
+   "AL_dispensed": 54.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-01-20T00:00:00.000",
+   "rain_mm": 8.6992087205,
+   "malaria_cases": 33,
+   "AL_dispensed": 33.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-01-27T00:00:00.000",
+   "rain_mm": 11.2219409154,
+   "malaria_cases": 42,
+   "AL_dispensed": 42.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-02-03T00:00:00.000",
+   "rain_mm": 7.5479789406,
+   "malaria_cases": 50,
+   "AL_dispensed": 50.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-02-10T00:00:00.000",
+   "rain_mm": 11.5157039972,
+   "malaria_cases": 45,
+   "AL_dispensed": 45.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-02-17T00:00:00.000",
+   "rain_mm": 28.8063710601,
+   "malaria_cases": 38,
+   "AL_dispensed": 38.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-02-24T00:00:00.000",
+   "rain_mm": 14.9478656439,
+   "malaria_cases": 41,
+   "AL_dispensed": 41.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-03-03T00:00:00.000",
+   "rain_mm": 3.7864857485,
+   "malaria_cases": 46,
+   "AL_dispensed": 46.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-03-10T00:00:00.000",
+   "rain_mm": 21.5468404262,
+   "malaria_cases": 55,
+   "AL_dispensed": 55.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-03-17T00:00:00.000",
+   "rain_mm": 18.2522369419,
+   "malaria_cases": 59,
+   "AL_dispensed": 59.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-03-24T00:00:00.000",
+   "rain_mm": 26.4410705015,
+   "malaria_cases": 46,
+   "AL_dispensed": 46.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-03-31T00:00:00.000",
+   "rain_mm": 42.1353821608,
+   "malaria_cases": 42,
+   "AL_dispensed": 42.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-04-07T00:00:00.000",
+   "rain_mm": 41.2573397992,
+   "malaria_cases": 51,
+   "AL_dispensed": 51.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-04-14T00:00:00.000",
+   "rain_mm": 194.7963864257,
+   "malaria_cases": 58,
+   "AL_dispensed": 58.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-04-21T00:00:00.000",
+   "rain_mm": 64.5227531506,
+   "malaria_cases": 45,
+   "AL_dispensed": 45.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-04-28T00:00:00.000",
+   "rain_mm": 34.0568431685,
+   "malaria_cases": 54,
+   "AL_dispensed": 54.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-05-05T00:00:00.000",
+   "rain_mm": 71.8233440131,
+   "malaria_cases": 107,
+   "AL_dispensed": 107.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-05-12T00:00:00.000",
+   "rain_mm": 50.7022439824,
+   "malaria_cases": 155,
+   "AL_dispensed": 155.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-05-19T00:00:00.000",
+   "rain_mm": 12.1925313352,
+   "malaria_cases": 110,
+   "AL_dispensed": 105.0,
+   "AL_unmet": 5.0,
+   "AL_stockout_days": 2.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-05-26T00:00:00.000",
+   "rain_mm": 31.4192576201,
+   "malaria_cases": 82,
+   "AL_dispensed": 0.0,
+   "AL_unmet": 82.0,
+   "AL_stockout_days": 7.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-06-02T00:00:00.000",
+   "rain_mm": 88.1229516668,
+   "malaria_cases": 94,
+   "AL_dispensed": 94.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-06-09T00:00:00.000",
+   "rain_mm": 21.8580105874,
+   "malaria_cases": 78,
+   "AL_dispensed": 78.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-06-16T00:00:00.000",
+   "rain_mm": 6.2963639861,
+   "malaria_cases": 59,
+   "AL_dispensed": 59.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-06-23T00:00:00.000",
+   "rain_mm": 7.4499342966,
+   "malaria_cases": 90,
+   "AL_dispensed": 90.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 1",
+   "week_start": "2025-06-30T00:00:00.000",
+   "rain_mm": 16.2099446796,
+   "malaria_cases": 77,
+   "AL_dispensed": 77.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-01-06T00:00:00.000",
+   "rain_mm": 5.5267367484,
+   "malaria_cases": 52,
+   "AL_dispensed": 52.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-01-13T00:00:00.000",
+   "rain_mm": 7.2919596357,
+   "malaria_cases": 61,
+   "AL_dispensed": 61.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-01-20T00:00:00.000",
+   "rain_mm": 8.6992087205,
+   "malaria_cases": 52,
+   "AL_dispensed": 52.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-01-27T00:00:00.000",
+   "rain_mm": 11.2219409154,
+   "malaria_cases": 52,
+   "AL_dispensed": 52.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-02-03T00:00:00.000",
+   "rain_mm": 7.5479789406,
+   "malaria_cases": 54,
+   "AL_dispensed": 54.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-02-10T00:00:00.000",
+   "rain_mm": 11.5157039972,
+   "malaria_cases": 55,
+   "AL_dispensed": 55.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-02-17T00:00:00.000",
+   "rain_mm": 28.8063710601,
+   "malaria_cases": 66,
+   "AL_dispensed": 66.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-02-24T00:00:00.000",
+   "rain_mm": 14.9478656439,
+   "malaria_cases": 68,
+   "AL_dispensed": 68.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-03-03T00:00:00.000",
+   "rain_mm": 3.7864857485,
+   "malaria_cases": 65,
+   "AL_dispensed": 65.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-03-10T00:00:00.000",
+   "rain_mm": 21.5468404262,
+   "malaria_cases": 82,
+   "AL_dispensed": 82.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-03-17T00:00:00.000",
+   "rain_mm": 18.2522369419,
+   "malaria_cases": 76,
+   "AL_dispensed": 76.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-03-24T00:00:00.000",
+   "rain_mm": 26.4410705015,
+   "malaria_cases": 64,
+   "AL_dispensed": 64.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-03-31T00:00:00.000",
+   "rain_mm": 42.1353821608,
+   "malaria_cases": 56,
+   "AL_dispensed": 56.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-04-07T00:00:00.000",
+   "rain_mm": 41.2573397992,
+   "malaria_cases": 68,
+   "AL_dispensed": 68.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-04-14T00:00:00.000",
+   "rain_mm": 194.7963864257,
+   "malaria_cases": 69,
+   "AL_dispensed": 69.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-04-21T00:00:00.000",
+   "rain_mm": 64.5227531506,
+   "malaria_cases": 79,
+   "AL_dispensed": 79.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-04-28T00:00:00.000",
+   "rain_mm": 34.0568431685,
+   "malaria_cases": 98,
+   "AL_dispensed": 98.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-05-05T00:00:00.000",
+   "rain_mm": 71.8233440131,
+   "malaria_cases": 139,
+   "AL_dispensed": 139.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-05-12T00:00:00.000",
+   "rain_mm": 50.7022439824,
+   "malaria_cases": 199,
+   "AL_dispensed": 199.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-05-19T00:00:00.000",
+   "rain_mm": 12.1925313352,
+   "malaria_cases": 187,
+   "AL_dispensed": 151.0,
+   "AL_unmet": 36.0,
+   "AL_stockout_days": 3.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-05-26T00:00:00.000",
+   "rain_mm": 31.4192576201,
+   "malaria_cases": 101,
+   "AL_dispensed": 0.0,
+   "AL_unmet": 101.0,
+   "AL_stockout_days": 7.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-06-02T00:00:00.000",
+   "rain_mm": 88.1229516668,
+   "malaria_cases": 157,
+   "AL_dispensed": 157.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-06-09T00:00:00.000",
+   "rain_mm": 21.8580105874,
+   "malaria_cases": 128,
+   "AL_dispensed": 128.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-06-16T00:00:00.000",
+   "rain_mm": 6.2963639861,
+   "malaria_cases": 83,
+   "AL_dispensed": 83.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-06-23T00:00:00.000",
+   "rain_mm": 7.4499342966,
+   "malaria_cases": 81,
+   "AL_dispensed": 81.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  },
+  {
+   "clinic_name": "Nyando Clinic 2",
+   "week_start": "2025-06-30T00:00:00.000",
+   "rain_mm": 16.2099446796,
+   "malaria_cases": 131,
+   "AL_dispensed": 131.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0
+  }
+ ],
+ "rain_malaria_lag_corr": {
+  "0": 0.405,
+  "1": 0.594,
+  "2": 0.733,
+  "3": 0.892,
+  "4": 0.952,
+  "5": 0.901,
+  "6": 0.754
+ },
+ "best_lag_weeks": 4,
+ "corr_malaria_al_stockout_weekly": 0.396,
+ "corr_malaria_al_stockout_clinic_weeks": 0.249,
+ "corr_respiratory_amox_stockout": 0.582,
+ "peak_rain_week": "2025-05-05",
+ "peak_malaria_week": "2025-06-02",
+ "peak_al_stockout_week": "2025-05-26",
+ "al_unmet": 601,
+ "al_demand": 19487,
+ "pca_noise95": [
+  0.0974,
+  0.0894,
+  0.0838,
+  0.0801,
+  0.0771,
+  0.0734
+ ],
+ "weekly_county": [
+  {
+   "week_start": "2025-01-06T00:00:00.000",
+   "rain_mm": 5.92,
+   "malaria_cases": 482,
+   "Respiratory": 899,
+   "AL_dispensed": 482.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -1.2,
+   "PC2": -0.35,
+   "AL_cover_weeks": 5.2,
+   "Amoxicillin_cover_weeks": 5.46
+  },
+  {
+   "week_start": "2025-01-13T00:00:00.000",
+   "rain_mm": 6.71,
+   "malaria_cases": 454,
+   "Respiratory": 972,
+   "AL_dispensed": 454.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -1.54,
+   "PC2": 0.34,
+   "AL_cover_weeks": 4.52,
+   "Amoxicillin_cover_weeks": 3.95
+  },
+  {
+   "week_start": "2025-01-20T00:00:00.000",
+   "rain_mm": 9.71,
+   "malaria_cases": 449,
+   "Respiratory": 926,
+   "AL_dispensed": 449.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -1.47,
+   "PC2": -0.27,
+   "AL_cover_weeks": 3.57,
+   "Amoxicillin_cover_weeks": 3.04
+  },
+  {
+   "week_start": "2025-01-27T00:00:00.000",
+   "rain_mm": 6.72,
+   "malaria_cases": 522,
+   "Respiratory": 912,
+   "AL_dispensed": 522.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -1.17,
+   "PC2": -0.32,
+   "AL_cover_weeks": 2.07,
+   "Amoxicillin_cover_weeks": 2.04
+  },
+  {
+   "week_start": "2025-02-03T00:00:00.000",
+   "rain_mm": 7.14,
+   "malaria_cases": 545,
+   "Respiratory": 900,
+   "AL_dispensed": 545.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.89,
+   "PC2": -0.46,
+   "AL_cover_weeks": 5.71,
+   "Amoxicillin_cover_weeks": 7.56
+  },
+  {
+   "week_start": "2025-02-10T00:00:00.000",
+   "rain_mm": 6.8,
+   "malaria_cases": 541,
+   "Respiratory": 939,
+   "AL_dispensed": 541.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.96,
+   "PC2": 0.02,
+   "AL_cover_weeks": 4.75,
+   "Amoxicillin_cover_weeks": 5.85
+  },
+  {
+   "week_start": "2025-02-17T00:00:00.000",
+   "rain_mm": 9.74,
+   "malaria_cases": 548,
+   "Respiratory": 944,
+   "AL_dispensed": 548.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.82,
+   "PC2": -0.11,
+   "AL_cover_weeks": 3.69,
+   "Amoxicillin_cover_weeks": 5.0
+  },
+  {
+   "week_start": "2025-02-24T00:00:00.000",
+   "rain_mm": 9.11,
+   "malaria_cases": 535,
+   "Respiratory": 949,
+   "AL_dispensed": 535.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.89,
+   "PC2": 0.18,
+   "AL_cover_weeks": 2.78,
+   "Amoxicillin_cover_weeks": 3.87
+  },
+  {
+   "week_start": "2025-03-03T00:00:00.000",
+   "rain_mm": 9.29,
+   "malaria_cases": 530,
+   "Respiratory": 946,
+   "AL_dispensed": 530.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.77,
+   "PC2": -0.24,
+   "AL_cover_weeks": 6.59,
+   "Amoxicillin_cover_weeks": 7.09
+  },
+  {
+   "week_start": "2025-03-10T00:00:00.000",
+   "rain_mm": 12.82,
+   "malaria_cases": 587,
+   "Respiratory": 981,
+   "AL_dispensed": 587.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -1.01,
+   "PC2": 0.04,
+   "AL_cover_weeks": 4.95,
+   "Amoxicillin_cover_weeks": 5.46
+  },
+  {
+   "week_start": "2025-03-17T00:00:00.000",
+   "rain_mm": 20.11,
+   "malaria_cases": 562,
+   "Respiratory": 927,
+   "AL_dispensed": 562.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.69,
+   "PC2": 0.21,
+   "AL_cover_weeks": 4.17,
+   "Amoxicillin_cover_weeks": 4.94
+  },
+  {
+   "week_start": "2025-03-24T00:00:00.000",
+   "rain_mm": 23.84,
+   "malaria_cases": 516,
+   "Respiratory": 932,
+   "AL_dispensed": 516.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.99,
+   "PC2": -0.36,
+   "AL_cover_weeks": 3.55,
+   "Amoxicillin_cover_weeks": 3.69
+  },
+  {
+   "week_start": "2025-03-31T00:00:00.000",
+   "rain_mm": 43.56,
+   "malaria_cases": 566,
+   "Respiratory": 983,
+   "AL_dispensed": 566.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.74,
+   "PC2": 0.0,
+   "AL_cover_weeks": 2.23,
+   "Amoxicillin_cover_weeks": 2.66
+  },
+  {
+   "week_start": "2025-04-07T00:00:00.000",
+   "rain_mm": 30.43,
+   "malaria_cases": 630,
+   "Respiratory": 944,
+   "AL_dispensed": 630.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.44,
+   "PC2": -0.84,
+   "AL_cover_weeks": 5.46,
+   "Amoxicillin_cover_weeks": 6.26
+  },
+  {
+   "week_start": "2025-04-14T00:00:00.000",
+   "rain_mm": 75.84,
+   "malaria_cases": 647,
+   "Respiratory": 887,
+   "AL_dispensed": 647.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": -0.06,
+   "PC2": -0.78,
+   "AL_cover_weeks": 4.32,
+   "Amoxicillin_cover_weeks": 6.29
+  },
+  {
+   "week_start": "2025-04-21T00:00:00.000",
+   "rain_mm": 53.06,
+   "malaria_cases": 728,
+   "Respiratory": 829,
+   "AL_dispensed": 728.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 0.67,
+   "PC2": -0.85,
+   "AL_cover_weeks": 2.84,
+   "Amoxicillin_cover_weeks": 5.35
+  },
+  {
+   "week_start": "2025-04-28T00:00:00.000",
+   "rain_mm": 74.8,
+   "malaria_cases": 857,
+   "Respiratory": 831,
+   "AL_dispensed": 857.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 1.07,
+   "PC2": -1.25,
+   "AL_cover_weeks": 1.41,
+   "Amoxicillin_cover_weeks": 4.1
+  },
+  {
+   "week_start": "2025-05-05T00:00:00.000",
+   "rain_mm": 80.26,
+   "malaria_cases": 1063,
+   "Respiratory": 885,
+   "AL_dispensed": 1063.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 1.83,
+   "PC2": -1.46,
+   "AL_cover_weeks": 3.17,
+   "Amoxicillin_cover_weeks": 6.84
+  },
+  {
+   "week_start": "2025-05-12T00:00:00.000",
+   "rain_mm": 57.76,
+   "malaria_cases": 1168,
+   "Respiratory": 997,
+   "AL_dispensed": 1168.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 1.75,
+   "PC2": -0.7,
+   "AL_cover_weeks": 1.89,
+   "Amoxicillin_cover_weeks": 5.19
+  },
+  {
+   "week_start": "2025-05-19T00:00:00.000",
+   "rain_mm": 28.89,
+   "malaria_cases": 1227,
+   "Respiratory": 935,
+   "AL_dispensed": 1186.0,
+   "AL_unmet": 41.0,
+   "AL_stockout_days": 5.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 2.14,
+   "PC2": -0.99,
+   "AL_cover_weeks": 0.83,
+   "Amoxicillin_cover_weeks": 4.71
+  },
+  {
+   "week_start": "2025-05-26T00:00:00.000",
+   "rain_mm": 34.3,
+   "malaria_cases": 1253,
+   "Respiratory": 1081,
+   "AL_dispensed": 803.0,
+   "AL_unmet": 450.0,
+   "AL_stockout_days": 39.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 2.28,
+   "PC2": 0.33,
+   "AL_cover_weeks": 0.17,
+   "Amoxicillin_cover_weeks": 3.12
+  },
+  {
+   "week_start": "2025-06-02T00:00:00.000",
+   "rain_mm": 30.71,
+   "malaria_cases": 1397,
+   "Respiratory": 1143,
+   "AL_dispensed": 1397.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 2.03,
+   "PC2": 0.3,
+   "AL_cover_weeks": 2.94,
+   "Amoxicillin_cover_weeks": 5.21
+  },
+  {
+   "week_start": "2025-06-09T00:00:00.000",
+   "rain_mm": 17.29,
+   "malaria_cases": 1094,
+   "Respiratory": 1190,
+   "AL_dispensed": 1094.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 0.97,
+   "PC2": 0.78,
+   "AL_cover_weeks": 2.76,
+   "Amoxicillin_cover_weeks": 4.18
+  },
+  {
+   "week_start": "2025-06-16T00:00:00.000",
+   "rain_mm": 7.36,
+   "malaria_cases": 940,
+   "Respiratory": 1331,
+   "AL_dispensed": 940.0,
+   "AL_unmet": 0.0,
+   "AL_stockout_days": 0.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 0.78,
+   "PC2": 1.79,
+   "AL_cover_weeks": 2.21,
+   "Amoxicillin_cover_weeks": 2.53
+  },
+  {
+   "week_start": "2025-06-23T00:00:00.000",
+   "rain_mm": 11.54,
+   "malaria_cases": 833,
+   "Respiratory": 1423,
+   "AL_dispensed": 822.0,
+   "AL_unmet": 11.0,
+   "AL_stockout_days": 2.0,
+   "Amoxicillin_stockout_days": 0.0,
+   "Amoxicillin_unmet": 0.0,
+   "PC1": 0.15,
+   "PC2": 2.37,
+   "AL_cover_weeks": 1.51,
+   "Amoxicillin_cover_weeks": 1.43
+  },
+  {
+   "week_start": "2025-06-30T00:00:00.000",
+   "rain_mm": 11.27,
+   "malaria_cases": 813,
+   "Respiratory": 1502,
+   "AL_dispensed": 714.0,
+   "AL_unmet": 99.0,
+   "AL_stockout_days": 17.0,
+   "Amoxicillin_stockout_days": 15.0,
+   "Amoxicillin_unmet": 74.0,
+   "PC1": -0.01,
+   "PC2": 2.62,
+   "AL_cover_weeks": 0.67,
+   "Amoxicillin_cover_weeks": 0.46
+  }
+ ],
+ "pc_by_month": {
+  "PC1": {
+   "2025-01": -1.35,
+   "2025-02": -0.89,
+   "2025-03": -0.84,
+   "2025-04": 0.31,
+   "2025-05": 2.0,
+   "2025-06": 0.79
+  },
+  "PC2": {
+   "2025-01": -0.15,
+   "2025-02": -0.1,
+   "2025-03": -0.07,
+   "2025-04": -0.93,
+   "2025-05": -0.7,
+   "2025-06": 1.57
+  },
+  "PC3": {
+   "2025-01": 0.41,
+   "2025-02": 0.18,
+   "2025-03": 0.0,
+   "2025-04": -0.1,
+   "2025-05": -0.43,
+   "2025-06": -0.05
+  }
+ },
+ "drug_totals": [
+  {
+   "medicine": "AL (artemether-lumefantrine)",
+   "dispensed": 18886.0,
+   "unmet": 601.0,
+   "stockout_days": 63
+  },
+  {
+   "medicine": "Albendazole",
+   "dispensed": 4626.0,
+   "unmet": 0.0,
+   "stockout_days": 0
+  },
+  {
+   "medicine": "Amlodipine",
+   "dispensed": 6970.0,
+   "unmet": 0.0,
+   "stockout_days": 0
+  },
+  {
+   "medicine": "Amoxicillin",
+   "dispensed": 13720.0,
+   "unmet": 74.0,
+   "stockout_days": 15
+  },
+  {
+   "medicine": "Ciprofloxacin",
+   "dispensed": 8008.0,
+   "unmet": 0.0,
+   "stockout_days": 0
+  },
+  {
+   "medicine": "Metformin",
+   "dispensed": 4034.0,
+   "unmet": 0.0,
+   "stockout_days": 0
+  },
+  {
+   "medicine": "ORS and zinc",
+   "dispensed": 9196.0,
+   "unmet": 89.0,
+   "stockout_days": 19
+  },
+  {
+   "medicine": "Paracetamol",
+   "dispensed": 49534.0,
+   "unmet": 0.0,
+   "stockout_days": 0
+  },
+  {
+   "medicine": "Salbutamol inhaler",
+   "dispensed": 1315.0,
+   "unmet": 19.0,
+   "stockout_days": 13
+  },
+  {
+   "medicine": "Tetracycline eye ointment",
+   "dispensed": 3085.0,
+   "unmet": 0.0,
+   "stockout_days": 0
+  }
+ ],
+ "anon_before": {
+  "quasi_identifiers": [
+   "date_of_birth",
+   "sex",
+   "village",
+   "visit_date"
+  ],
+  "unique_records_pct": 99.09,
+  "records_below_k_pct": 100.0,
+  "median_group_size": 1.0
+ },
+ "anon_after": {
+  "quasi_identifiers": [
+   "age_band",
+   "sex",
+   "sub_county",
+   "week_start"
+  ],
+  "unique_records_pct": 0.0,
+  "records_below_k_pct": 0.0,
+  "median_group_size": 60.0,
+  "suppressed_records": 0,
+  "groups_with_one_ailment_pct": 0.0
+ },
+ "repeat_visit_people_pct": 52.5
+}

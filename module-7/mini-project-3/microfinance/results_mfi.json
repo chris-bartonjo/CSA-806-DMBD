@@ -1,0 +1,223 @@
+{
+  "transactions_raw": 1048567,
+  "transactions_clean": 983861,
+  "clients": 838045,
+  "selected": [
+    "avg_kes",
+    "balance_kes",
+    "spend_ratio",
+    "recency_days",
+    "age"
+  ],
+  "dropped": [
+    "txn_count",
+    "total_kes",
+    "max_kes",
+    "female"
+  ],
+  "high_corr_pairs": [
+    [
+      "total_kes",
+      "avg_kes",
+      0.985
+    ],
+    [
+      "total_kes",
+      "max_kes",
+      0.997
+    ],
+    [
+      "avg_kes",
+      "max_kes",
+      0.993
+    ]
+  ],
+  "silhouette_search": [
+    {
+      "set": "All 9 features",
+      "k": 2,
+      "silhouette": 0.3269,
+      "wcss": 1475040.1223
+    },
+    {
+      "set": "All 9 features",
+      "k": 3,
+      "silhouette": 0.2286,
+      "wcss": 1343791.2246
+    },
+    {
+      "set": "All 9 features",
+      "k": 4,
+      "silhouette": 0.2213,
+      "wcss": 1196775.1282
+    },
+    {
+      "set": "All 9 features",
+      "k": 5,
+      "silhouette": 0.2914,
+      "wcss": 1004189.0495
+    },
+    {
+      "set": "All 9 features",
+      "k": 6,
+      "silhouette": 0.3238,
+      "wcss": 900677.7631
+    },
+    {
+      "set": "All 9 features",
+      "k": 7,
+      "silhouette": 0.2665,
+      "wcss": 894194.3571
+    },
+    {
+      "set": "All 9 features",
+      "k": 8,
+      "silhouette": 0.3178,
+      "wcss": 817631.6802
+    },
+    {
+      "set": "5 selected features",
+      "k": 2,
+      "silhouette": 0.3463,
+      "wcss": 856233.1482
+    },
+    {
+      "set": "5 selected features",
+      "k": 3,
+      "silhouette": 0.3449,
+      "wcss": 652785.4702
+    },
+    {
+      "set": "5 selected features",
+      "k": 4,
+      "silhouette": 0.3573,
+      "wcss": 546733.6523
+    },
+    {
+      "set": "5 selected features",
+      "k": 5,
+      "silhouette": 0.3606,
+      "wcss": 474294.5907
+    },
+    {
+      "set": "5 selected features",
+      "k": 6,
+      "silhouette": 0.3264,
+      "wcss": 438314.676
+    },
+    {
+      "set": "5 selected features",
+      "k": 7,
+      "silhouette": 0.3305,
+      "wcss": 399395.6206
+    },
+    {
+      "set": "5 selected features",
+      "k": 8,
+      "silhouette": 0.3047,
+      "wcss": 382125.356
+    },
+    {
+      "set": "5 selected, not scaled",
+      "k": 2,
+      "silhouette": 0.6469,
+      "wcss": 31445693.4052
+    },
+    {
+      "set": "5 selected, not scaled",
+      "k": 3,
+      "silhouette": 0.6402,
+      "wcss": 24479653.5613
+    },
+    {
+      "set": "5 selected, not scaled",
+      "k": 4,
+      "silhouette": 0.524,
+      "wcss": 18889062.7115
+    },
+    {
+      "set": "5 selected, not scaled",
+      "k": 5,
+      "silhouette": 0.4512,
+      "wcss": 16348943.2853
+    },
+    {
+      "set": "5 selected, not scaled",
+      "k": 6,
+      "silhouette": 0.527,
+      "wcss": 13505200.975
+    },
+    {
+      "set": "5 selected, not scaled",
+      "k": 7,
+      "silhouette": 0.4923,
+      "wcss": 12288006.3522
+    },
+    {
+      "set": "5 selected, not scaled",
+      "k": 8,
+      "silhouette": 0.4701,
+      "wcss": 10830243.1019
+    }
+  ],
+  "k": 4,
+  "silhouette_full": 0.3571,
+  "profiles": [
+    {
+      "prediction": 0,
+      "clients": 163512,
+      "avg_kes": 2173.755,
+      "balance_kes": 90467.205,
+      "spend_ratio": 0.026,
+      "recency_days": 56,
+      "age": 41,
+      "txn_count": 1,
+      "female_share": 0.277,
+      "share_pct": 19.511,
+      "segment": "Established older savers"
+    },
+    {
+      "prediction": 1,
+      "clients": 317461,
+      "avg_kes": 565.5,
+      "balance_kes": 22923.435,
+      "spend_ratio": 0.028,
+      "recency_days": 43,
+      "age": 27,
+      "txn_count": 1,
+      "female_share": 0.282,
+      "share_pct": 37.881,
+      "segment": "Active young savers"
+    },
+    {
+      "prediction": 2,
+      "clients": 56993,
+      "avg_kes": 750.0,
+      "balance_kes": 56.28,
+      "spend_ratio": 12.414,
+      "recency_days": 56,
+      "age": 27,
+      "txn_count": 1,
+      "female_share": 0.23,
+      "share_pct": 6.801,
+      "segment": "Near-zero balance spenders"
+    },
+    {
+      "prediction": 3,
+      "clients": 300079,
+      "avg_kes": 450.0,
+      "balance_kes": 20161.905,
+      "spend_ratio": 0.023,
+      "recency_days": 69,
+      "age": 27,
+      "txn_count": 1,
+      "female_share": 0.281,
+      "share_pct": 35.807,
+      "segment": "Dormant young savers"
+    }
+  ],
+  "pca_var": [
+    0.3506,
+    0.2522
+  ]
+}

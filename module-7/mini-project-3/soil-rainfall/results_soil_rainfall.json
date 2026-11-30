@@ -1,0 +1,662 @@
+{
+  "features": [
+    "rain_mm",
+    "rain_cv_pct",
+    "long_rains_pct",
+    "short_rains_pct",
+    "soil_ph",
+    "soc_g_kg",
+    "cec_cmol_kg",
+    "sand_pct"
+  ],
+  "dropped_correlated": [
+    [
+      "rain_mm",
+      "rainy_days",
+      0.95
+    ],
+    [
+      "rain_mm",
+      "soil_ph",
+      -0.91
+    ],
+    [
+      "rainy_days",
+      "soil_ph",
+      -0.91
+    ],
+    [
+      "soc_g_kg",
+      "nitrogen_g_kg",
+      0.98
+    ],
+    [
+      "clay_pct",
+      "sand_pct",
+      -0.91
+    ]
+  ],
+  "search": [
+    {
+      "k": 2,
+      "kmeans_sil": 0.5868,
+      "kmeans_wcss": 197.7149,
+      "bisect_sil": 0.5868,
+      "bisect_wcss": 197.7149,
+      "agreement_ari": 1.0
+    },
+    {
+      "k": 3,
+      "kmeans_sil": 0.4787,
+      "kmeans_wcss": 167.4488,
+      "bisect_sil": 0.4645,
+      "bisect_wcss": 161.8456,
+      "agreement_ari": 0.4569
+    },
+    {
+      "k": 4,
+      "kmeans_sil": 0.4445,
+      "kmeans_wcss": 139.6029,
+      "bisect_sil": 0.4324,
+      "bisect_wcss": 131.6904,
+      "agreement_ari": 0.6412
+    },
+    {
+      "k": 5,
+      "kmeans_sil": 0.3952,
+      "kmeans_wcss": 121.9856,
+      "bisect_sil": 0.374,
+      "bisect_wcss": 118.6845,
+      "agreement_ari": 0.5176
+    },
+    {
+      "k": 6,
+      "kmeans_sil": 0.4138,
+      "kmeans_wcss": 104.7548,
+      "bisect_sil": 0.3368,
+      "bisect_wcss": 107.8035,
+      "agreement_ari": 0.5135
+    },
+    {
+      "k": 7,
+      "kmeans_sil": 0.4089,
+      "kmeans_wcss": 91.0165,
+      "bisect_sil": 0.3229,
+      "bisect_wcss": 97.0403,
+      "agreement_ari": 0.5254
+    }
+  ],
+  "k": 4,
+  "silhouette_kmeans": 0.4445,
+  "silhouette_bisecting": 0.4324,
+  "ari": 0.641,
+  "profiles_km": [
+    {
+      "km": 0,
+      "zone": "Semi-arid east and coast",
+      "counties": 10,
+      "rain_mm": 905.7,
+      "rain_cv_pct": 38.5,
+      "long_rains_pct": 39.1,
+      "short_rains_pct": 40.9,
+      "soil_ph": 6.4,
+      "soc_g_kg": 15.5,
+      "cec_cmol_kg": 17.2,
+      "sand_pct": 47.9,
+      "temp_c": 24.4,
+      "elevation_m": 589.0
+    },
+    {
+      "km": 1,
+      "zone": "Wet highlands",
+      "counties": 20,
+      "rain_mm": 1389.8,
+      "rain_cv_pct": 26.4,
+      "long_rains_pct": 35.2,
+      "short_rains_pct": 28.5,
+      "soil_ph": 5.7,
+      "soc_g_kg": 31.0,
+      "cec_cmol_kg": 21.7,
+      "sand_pct": 30.9,
+      "temp_c": 18.8,
+      "elevation_m": 1722.0
+    },
+    {
+      "km": 2,
+      "zone": "Arid north",
+      "counties": 6,
+      "rain_mm": 362.1,
+      "rain_cv_pct": 46.1,
+      "long_rains_pct": 41.4,
+      "short_rains_pct": 47.4,
+      "soil_ph": 7.7,
+      "soc_g_kg": 10.5,
+      "cec_cmol_kg": 19.9,
+      "sand_pct": 47.4,
+      "temp_c": 28.0,
+      "elevation_m": 350.7
+    },
+    {
+      "km": 3,
+      "zone": "Rift Valley mid-rainfall",
+      "counties": 11,
+      "rain_mm": 772.7,
+      "rain_cv_pct": 38.3,
+      "long_rains_pct": 35.3,
+      "short_rains_pct": 30.4,
+      "soil_ph": 6.7,
+      "soc_g_kg": 22.1,
+      "cec_cmol_kg": 24.7,
+      "sand_pct": 37.9,
+      "temp_c": 21.3,
+      "elevation_m": 1433.7
+    }
+  ],
+  "profiles_bk": [
+    {
+      "bk": 0,
+      "zone": "Wet highlands",
+      "counties": 16,
+      "rain_mm": 1432.9,
+      "rain_cv_pct": 24.9,
+      "long_rains_pct": 36.4,
+      "short_rains_pct": 30.4,
+      "soil_ph": 5.7,
+      "soc_g_kg": 30.4,
+      "cec_cmol_kg": 21.1,
+      "sand_pct": 30.3,
+      "temp_c": 19.4,
+      "elevation_m": 1597.7
+    },
+    {
+      "bk": 1,
+      "zone": "Rift Valley mid-rainfall",
+      "counties": 11,
+      "rain_mm": 986.1,
+      "rain_cv_pct": 35.0,
+      "long_rains_pct": 31.8,
+      "short_rains_pct": 25.6,
+      "soil_ph": 6.2,
+      "soc_g_kg": 28.5,
+      "cec_cmol_kg": 24.5,
+      "sand_pct": 35.0,
+      "temp_c": 18.7,
+      "elevation_m": 1825.5
+    },
+    {
+      "bk": 2,
+      "zone": "Semi-arid east and coast",
+      "counties": 11,
+      "rain_mm": 903.7,
+      "rain_cv_pct": 39.7,
+      "long_rains_pct": 39.3,
+      "short_rains_pct": 40.3,
+      "soil_ph": 6.4,
+      "soc_g_kg": 15.7,
+      "cec_cmol_kg": 17.7,
+      "sand_pct": 46.5,
+      "temp_c": 23.9,
+      "elevation_m": 684.2
+    },
+    {
+      "bk": 3,
+      "zone": "Arid north",
+      "counties": 9,
+      "rain_mm": 423.3,
+      "rain_cv_pct": 43.5,
+      "long_rains_pct": 40.7,
+      "short_rains_pct": 43.1,
+      "soil_ph": 7.6,
+      "soc_g_kg": 11.9,
+      "cec_cmol_kg": 21.7,
+      "sand_pct": 46.2,
+      "temp_c": 26.9,
+      "elevation_m": 559.6
+    }
+  ],
+  "members_km": {
+    "Arid north": [
+      "Garissa",
+      "Isiolo",
+      "Mandera",
+      "Marsabit",
+      "Tana River",
+      "Wajir"
+    ],
+    "Rift Valley mid-rainfall": [
+      "Baringo",
+      "Kajiado",
+      "Kiambu",
+      "Laikipia",
+      "Meru",
+      "Nairobi",
+      "Nakuru",
+      "Narok",
+      "Samburu",
+      "Turkana",
+      "West Pokot"
+    ],
+    "Semi-arid east and coast": [
+      "Embu",
+      "Kilifi",
+      "Kitui",
+      "Kwale",
+      "Lamu",
+      "Machakos",
+      "Makueni",
+      "Mombasa",
+      "Taita Taveta",
+      "Tharaka-Nithi"
+    ],
+    "Wet highlands": [
+      "Bomet",
+      "Bungoma",
+      "Busia",
+      "Elgeyo-Marakwet",
+      "Homa Bay",
+      "Kakamega",
+      "Kericho",
+      "Kirinyaga",
+      "Kisii",
+      "Kisumu",
+      "Migori",
+      "Murang'a",
+      "Nandi",
+      "Nyamira",
+      "Nyandarua",
+      "Nyeri",
+      "Siaya",
+      "Trans Nzoia",
+      "Uasin Gishu",
+      "Vihiga"
+    ]
+  },
+  "members_bk": {
+    "Arid north": [
+      "Garissa",
+      "Isiolo",
+      "Kajiado",
+      "Mandera",
+      "Marsabit",
+      "Samburu",
+      "Tana River",
+      "Turkana",
+      "Wajir"
+    ],
+    "Rift Valley mid-rainfall": [
+      "Baringo",
+      "Elgeyo-Marakwet",
+      "Kiambu",
+      "Laikipia",
+      "Meru",
+      "Nakuru",
+      "Narok",
+      "Nyandarua",
+      "Trans Nzoia",
+      "Uasin Gishu",
+      "West Pokot"
+    ],
+    "Semi-arid east and coast": [
+      "Embu",
+      "Kilifi",
+      "Kitui",
+      "Kwale",
+      "Lamu",
+      "Machakos",
+      "Makueni",
+      "Mombasa",
+      "Nairobi",
+      "Taita Taveta",
+      "Tharaka-Nithi"
+    ],
+    "Wet highlands": [
+      "Bomet",
+      "Bungoma",
+      "Busia",
+      "Homa Bay",
+      "Kakamega",
+      "Kericho",
+      "Kirinyaga",
+      "Kisii",
+      "Kisumu",
+      "Migori",
+      "Murang'a",
+      "Nandi",
+      "Nyamira",
+      "Nyeri",
+      "Siaya",
+      "Vihiga"
+    ]
+  },
+  "assignments": [
+    {
+      "county": "Baringo",
+      "km": 3,
+      "bk": 1,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Bomet",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Bungoma",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Busia",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Elgeyo-Marakwet",
+      "km": 1,
+      "bk": 1,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Embu",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Garissa",
+      "km": 2,
+      "bk": 3,
+      "km_zone": "Arid north",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Homa Bay",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Isiolo",
+      "km": 2,
+      "bk": 3,
+      "km_zone": "Arid north",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Kajiado",
+      "km": 3,
+      "bk": 3,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Kakamega",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Kericho",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Kiambu",
+      "km": 3,
+      "bk": 1,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Kilifi",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Kirinyaga",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Kisii",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Kisumu",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Kitui",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Kwale",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Laikipia",
+      "km": 3,
+      "bk": 1,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Lamu",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Machakos",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Makueni",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Mandera",
+      "km": 2,
+      "bk": 3,
+      "km_zone": "Arid north",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Marsabit",
+      "km": 2,
+      "bk": 3,
+      "km_zone": "Arid north",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Meru",
+      "km": 3,
+      "bk": 1,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Migori",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Mombasa",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Murang'a",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Nairobi",
+      "km": 3,
+      "bk": 2,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Nakuru",
+      "km": 3,
+      "bk": 1,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Nandi",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Narok",
+      "km": 3,
+      "bk": 1,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Nyamira",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Nyandarua",
+      "km": 1,
+      "bk": 1,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Nyeri",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Samburu",
+      "km": 3,
+      "bk": 3,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Siaya",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Taita Taveta",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Tana River",
+      "km": 2,
+      "bk": 3,
+      "km_zone": "Arid north",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Tharaka-Nithi",
+      "km": 0,
+      "bk": 2,
+      "km_zone": "Semi-arid east and coast",
+      "bk_zone": "Semi-arid east and coast"
+    },
+    {
+      "county": "Trans Nzoia",
+      "km": 1,
+      "bk": 1,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Turkana",
+      "km": 3,
+      "bk": 3,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "Uasin Gishu",
+      "km": 1,
+      "bk": 1,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Rift Valley mid-rainfall"
+    },
+    {
+      "county": "Vihiga",
+      "km": 1,
+      "bk": 0,
+      "km_zone": "Wet highlands",
+      "bk_zone": "Wet highlands"
+    },
+    {
+      "county": "Wajir",
+      "km": 2,
+      "bk": 3,
+      "km_zone": "Arid north",
+      "bk_zone": "Arid north"
+    },
+    {
+      "county": "West Pokot",
+      "km": 3,
+      "bk": 1,
+      "km_zone": "Rift Valley mid-rainfall",
+      "bk_zone": "Rift Valley mid-rainfall"
+    }
+  ]
+}

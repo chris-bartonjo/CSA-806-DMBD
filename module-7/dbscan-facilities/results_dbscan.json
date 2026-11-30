@@ -1,0 +1,718 @@
+{
+  "source": {
+    "url": "https://data.humdata.org/dataset/health-facilities-in-sub-saharan-africa",
+    "file_url": "https://data.humdata.org/dataset/eb1ba830-9464-43c8-9370-28cee0c99f5d/resource/758d5c17-88f4-42b2-9d4b-4bfe32d4acf7/download/sub-saharan_health_facilities.xlsx",
+    "county_url": "https://data.humdata.org/dataset/cod-ab-ken",
+    "accessed": "29 November 2026",
+    "licence": "CC BY 4.0",
+    "rows_all_countries": 98745,
+    "rows_kenya": 6146
+  },
+  "cleaning": {
+    "kenya_rows": 6146,
+    "missing_coords": 102,
+    "outside_box_other": 0,
+    "duplicates": 3,
+    "wrong_county": 22,
+    "clean_rows": 6019
+  },
+  "all_facilities_test": {
+    "n": 6019,
+    "knee_km": 17.5,
+    "clusters": 15,
+    "largest_share": 0.8099
+  },
+  "subset": {
+    "n": 1440,
+    "hospitals": 401,
+    "health_centres": 1039,
+    "dispensaries_clinics_left_out": 4579,
+    "counties": 47,
+    "ownership": {
+      "MoH": 1099,
+      "FBO": 274,
+      "Local authority": 36,
+      "NGO": 23,
+      "CBO": 8
+    }
+  },
+  "kdist": {
+    "4": {
+      "knee_km": 18.9,
+      "median_km": 8.8,
+      "p75_km": 14.7,
+      "p90_km": 27.4
+    },
+    "6": {
+      "knee_km": 28.1,
+      "median_km": 11.6,
+      "p75_km": 19.7,
+      "p90_km": 44.5
+    },
+    "8": {
+      "knee_km": 24.4,
+      "median_km": 13.6,
+      "p75_km": 22.3,
+      "p90_km": 55.8
+    },
+    "10": {
+      "knee_km": 29.2,
+      "median_km": 15.7,
+      "p75_km": 25.7,
+      "p90_km": 66.6
+    },
+    "12": {
+      "knee_km": 30.0,
+      "median_km": 17.7,
+      "p75_km": 28.1,
+      "p90_km": 74.6
+    }
+  },
+  "grid": [
+    {
+      "eps_km": 10,
+      "min_pts": 4,
+      "clusters": 38,
+      "noise_share": 0.3236,
+      "largest_share": 0.2403,
+      "silhouette": -0.0439,
+      "accepted": true
+    },
+    {
+      "eps_km": 10,
+      "min_pts": 6,
+      "clusters": 20,
+      "noise_share": 0.466,
+      "largest_share": 0.1951,
+      "silhouette": 0.241,
+      "accepted": false
+    },
+    {
+      "eps_km": 10,
+      "min_pts": 8,
+      "clusters": 20,
+      "noise_share": 0.5764,
+      "largest_share": 0.0903,
+      "silhouette": 0.3561,
+      "accepted": false
+    },
+    {
+      "eps_km": 10,
+      "min_pts": 10,
+      "clusters": 14,
+      "noise_share": 0.6799,
+      "largest_share": 0.0778,
+      "silhouette": 0.5814,
+      "accepted": false
+    },
+    {
+      "eps_km": 10,
+      "min_pts": 12,
+      "clusters": 9,
+      "noise_share": 0.75,
+      "largest_share": 0.0708,
+      "silhouette": 0.6191,
+      "accepted": false
+    },
+    {
+      "eps_km": 15,
+      "min_pts": 4,
+      "clusters": 25,
+      "noise_share": 0.1812,
+      "largest_share": 0.4153,
+      "silhouette": -0.0059,
+      "accepted": true
+    },
+    {
+      "eps_km": 15,
+      "min_pts": 6,
+      "clusters": 10,
+      "noise_share": 0.2611,
+      "largest_share": 0.4007,
+      "silhouette": 0.2193,
+      "accepted": true
+    },
+    {
+      "eps_km": 15,
+      "min_pts": 8,
+      "clusters": 11,
+      "noise_share": 0.3111,
+      "largest_share": 0.3312,
+      "silhouette": 0.1469,
+      "accepted": true
+    },
+    {
+      "eps_km": 15,
+      "min_pts": 10,
+      "clusters": 16,
+      "noise_share": 0.359,
+      "largest_share": 0.2653,
+      "silhouette": 0.1073,
+      "accepted": false
+    },
+    {
+      "eps_km": 15,
+      "min_pts": 12,
+      "clusters": 10,
+      "noise_share": 0.4653,
+      "largest_share": 0.2424,
+      "silhouette": 0.1504,
+      "accepted": false
+    },
+    {
+      "eps_km": 20,
+      "min_pts": 4,
+      "clusters": 18,
+      "noise_share": 0.1278,
+      "largest_share": 0.7868,
+      "silhouette": -0.2083,
+      "accepted": false
+    },
+    {
+      "eps_km": 20,
+      "min_pts": 6,
+      "clusters": 5,
+      "noise_share": 0.1944,
+      "largest_share": 0.7507,
+      "silhouette": 0.2512,
+      "accepted": false
+    },
+    {
+      "eps_km": 20,
+      "min_pts": 8,
+      "clusters": 6,
+      "noise_share": 0.2243,
+      "largest_share": 0.4215,
+      "silhouette": 0.1396,
+      "accepted": true
+    },
+    {
+      "eps_km": 20,
+      "min_pts": 10,
+      "clusters": 6,
+      "noise_share": 0.2562,
+      "largest_share": 0.4083,
+      "silhouette": 0.3601,
+      "accepted": true
+    },
+    {
+      "eps_km": 20,
+      "min_pts": 12,
+      "clusters": 6,
+      "noise_share": 0.2833,
+      "largest_share": 0.3938,
+      "silhouette": 0.3781,
+      "accepted": true
+    },
+    {
+      "eps_km": 25,
+      "min_pts": 4,
+      "clusters": 18,
+      "noise_share": 0.0903,
+      "largest_share": 0.8146,
+      "silhouette": -0.0608,
+      "accepted": false
+    },
+    {
+      "eps_km": 25,
+      "min_pts": 6,
+      "clusters": 7,
+      "noise_share": 0.1417,
+      "largest_share": 0.8007,
+      "silhouette": 0.3515,
+      "accepted": false
+    },
+    {
+      "eps_km": 25,
+      "min_pts": 8,
+      "clusters": 3,
+      "noise_share": 0.1812,
+      "largest_share": 0.7833,
+      "silhouette": 0.5288,
+      "accepted": false
+    },
+    {
+      "eps_km": 25,
+      "min_pts": 10,
+      "clusters": 4,
+      "noise_share": 0.1986,
+      "largest_share": 0.75,
+      "silhouette": 0.2317,
+      "accepted": false
+    },
+    {
+      "eps_km": 25,
+      "min_pts": 12,
+      "clusters": 5,
+      "noise_share": 0.2167,
+      "largest_share": 0.4271,
+      "silhouette": 0.4314,
+      "accepted": true
+    },
+    {
+      "eps_km": 30,
+      "min_pts": 4,
+      "clusters": 19,
+      "noise_share": 0.0715,
+      "largest_share": 0.8208,
+      "silhouette": 0.1088,
+      "accepted": false
+    },
+    {
+      "eps_km": 30,
+      "min_pts": 6,
+      "clusters": 7,
+      "noise_share": 0.1215,
+      "largest_share": 0.8125,
+      "silhouette": 0.3601,
+      "accepted": false
+    },
+    {
+      "eps_km": 30,
+      "min_pts": 8,
+      "clusters": 4,
+      "noise_share": 0.1528,
+      "largest_share": 0.8035,
+      "silhouette": 0.4654,
+      "accepted": false
+    },
+    {
+      "eps_km": 30,
+      "min_pts": 10,
+      "clusters": 3,
+      "noise_share": 0.1618,
+      "largest_share": 0.8007,
+      "silhouette": 0.5238,
+      "accepted": false
+    },
+    {
+      "eps_km": 30,
+      "min_pts": 12,
+      "clusters": 3,
+      "noise_share": 0.1757,
+      "largest_share": 0.7868,
+      "silhouette": 0.5289,
+      "accepted": false
+    }
+  ],
+  "chosen": {
+    "eps_km": 25,
+    "min_pts": 12,
+    "silhouette": 0.431,
+    "accepted_settings": 8,
+    "grid_runs": 25
+  },
+  "final": {
+    "clusters": 5,
+    "noise": 312,
+    "noise_share": 0.2167,
+    "clustered": 1128,
+    "core": 1006,
+    "border": 122
+  },
+  "clusters": [
+    {
+      "cluster": 1,
+      "size": 615,
+      "share": 0.4271,
+      "hospitals": 168,
+      "core": 573,
+      "n_counties": 20,
+      "top_county": "Kakamega",
+      "top_county_n": 67,
+      "counties": {
+        "Kakamega": 67,
+        "Homa Bay": 59,
+        "Nyamira": 52,
+        "Kisii": 46,
+        "Kisumu": 42,
+        "Siaya": 41,
+        "Migori": 39,
+        "Bungoma": 31,
+        "Elgeyo-Marakwet": 31,
+        "Uasin Gishu": 28,
+        "Vihiga": 26,
+        "Nandi": 25,
+        "Baringo": 22,
+        "Busia": 22,
+        "Kericho": 22,
+        "Bomet": 21,
+        "Trans Nzoia": 19,
+        "Narok": 14,
+        "West Pokot": 6,
+        "Nakuru": 2
+      },
+      "median_nn_km": 3.9
+    },
+    {
+      "cluster": 2,
+      "size": 455,
+      "share": 0.316,
+      "hospitals": 133,
+      "core": 399,
+      "n_counties": 17,
+      "top_county": "Nairobi",
+      "top_county_n": 63,
+      "counties": {
+        "Nairobi": 63,
+        "Kiambu": 62,
+        "Meru": 49,
+        "Nakuru": 40,
+        "Machakos": 34,
+        "Makueni": 32,
+        "Kirinyaga": 30,
+        "Nyeri": 30,
+        "Murang'a": 27,
+        "Nyandarua": 27,
+        "Tharaka-Nithi": 21,
+        "Embu": 16,
+        "Kajiado": 14,
+        "Laikipia": 5,
+        "Isiolo": 2,
+        "Kitui": 2,
+        "Baringo": 1
+      },
+      "median_nn_km": 3.7
+    },
+    {
+      "cluster": 3,
+      "size": 30,
+      "share": 0.0208,
+      "hospitals": 12,
+      "core": 22,
+      "n_counties": 3,
+      "top_county": "Mombasa",
+      "top_county_n": 15,
+      "counties": {
+        "Mombasa": 15,
+        "Kilifi": 8,
+        "Kwale": 7
+      },
+      "median_nn_km": 3.8
+    },
+    {
+      "cluster": 4,
+      "size": 16,
+      "share": 0.0111,
+      "hospitals": 4,
+      "core": 11,
+      "n_counties": 1,
+      "top_county": "Taita Taveta",
+      "top_county_n": 16,
+      "counties": {
+        "Taita Taveta": 16
+      },
+      "median_nn_km": 4.0
+    },
+    {
+      "cluster": 5,
+      "size": 12,
+      "share": 0.0083,
+      "hospitals": 5,
+      "core": 1,
+      "n_counties": 2,
+      "top_county": "Kitui",
+      "top_county_n": 11,
+      "counties": {
+        "Kitui": 11,
+        "Machakos": 1
+      },
+      "median_nn_km": 9.3
+    }
+  ],
+  "noise": {
+    "n": 312,
+    "share": 0.2167,
+    "by_county": {
+      "Kitui": {
+        "noise": 37,
+        "total": 50,
+        "noise_share": 0.74,
+        "km2_per_facility": 609
+      },
+      "Wajir": {
+        "noise": 35,
+        "total": 35,
+        "noise_share": 1.0,
+        "km2_per_facility": 1619
+      },
+      "Garissa": {
+        "noise": 31,
+        "total": 31,
+        "noise_share": 1.0,
+        "km2_per_facility": 1406
+      },
+      "Turkana": {
+        "noise": 28,
+        "total": 28,
+        "noise_share": 1.0,
+        "km2_per_facility": 2505
+      },
+      "Mandera": {
+        "noise": 25,
+        "total": 25,
+        "noise_share": 1.0,
+        "km2_per_facility": 1039
+      },
+      "Marsabit": {
+        "noise": 24,
+        "total": 24,
+        "noise_share": 1.0,
+        "km2_per_facility": 3168
+      },
+      "Narok": {
+        "noise": 18,
+        "total": 32,
+        "noise_share": 0.562,
+        "km2_per_facility": 560
+      },
+      "Kajiado": {
+        "noise": 17,
+        "total": 31,
+        "noise_share": 0.548,
+        "km2_per_facility": 706
+      },
+      "Samburu": {
+        "noise": 12,
+        "total": 12,
+        "noise_share": 1.0,
+        "km2_per_facility": 1751
+      },
+      "Kilifi": {
+        "noise": 11,
+        "total": 19,
+        "noise_share": 0.579,
+        "km2_per_facility": 663
+      },
+      "Tana River": {
+        "noise": 9,
+        "total": 9,
+        "noise_share": 1.0,
+        "km2_per_facility": 4355
+      },
+      "Nakuru": {
+        "noise": 9,
+        "total": 51,
+        "noise_share": 0.176,
+        "km2_per_facility": 147
+      },
+      "Taita Taveta": {
+        "noise": 8,
+        "total": 24,
+        "noise_share": 0.333,
+        "km2_per_facility": 714
+      },
+      "Baringo": {
+        "noise": 8,
+        "total": 31,
+        "noise_share": 0.258,
+        "km2_per_facility": 351
+      },
+      "Lamu": {
+        "noise": 7,
+        "total": 7,
+        "noise_share": 1.0,
+        "km2_per_facility": 864
+      },
+      "Laikipia": {
+        "noise": 7,
+        "total": 12,
+        "noise_share": 0.583,
+        "km2_per_facility": 795
+      },
+      "West Pokot": {
+        "noise": 7,
+        "total": 13,
+        "noise_share": 0.538,
+        "km2_per_facility": 716
+      },
+      "Makueni": {
+        "noise": 6,
+        "total": 38,
+        "noise_share": 0.158,
+        "km2_per_facility": 215
+      },
+      "Isiolo": {
+        "noise": 4,
+        "total": 6,
+        "noise_share": 0.667,
+        "km2_per_facility": 4233
+      },
+      "Kwale": {
+        "noise": 4,
+        "total": 11,
+        "noise_share": 0.364,
+        "km2_per_facility": 751
+      },
+      "Machakos": {
+        "noise": 4,
+        "total": 39,
+        "noise_share": 0.103,
+        "km2_per_facility": 155
+      },
+      "Meru": {
+        "noise": 1,
+        "total": 50,
+        "noise_share": 0.02,
+        "km2_per_facility": 140
+      }
+    },
+    "top10_noise": 238,
+    "top10_share_of_noise": 0.7628,
+    "counties_all_noise": [
+      "Wajir",
+      "Garissa",
+      "Turkana",
+      "Mandera",
+      "Marsabit",
+      "Samburu",
+      "Tana River",
+      "Lamu"
+    ],
+    "counties_no_noise": 25,
+    "noisy_counties_75": [
+      "Wajir",
+      "Garissa",
+      "Turkana",
+      "Mandera",
+      "Marsabit",
+      "Samburu",
+      "Tana River",
+      "Lamu"
+    ],
+    "km2_per_facility_noisy": 1980,
+    "km2_per_facility_rest": 199,
+    "level": {
+      "Health centre": {
+        "noise": 233,
+        "clustered": 806,
+        "noise_share": 0.224
+      },
+      "Hospital": {
+        "noise": 79,
+        "clustered": 322,
+        "noise_share": 0.197
+      }
+    },
+    "ownership": {
+      "CBO": {
+        "noise": 1,
+        "clustered": 7,
+        "noise_share": 0.125,
+        "share_of_noise": 0.003,
+        "share_of_clustered": 0.006
+      },
+      "FBO": {
+        "noise": 33,
+        "clustered": 241,
+        "noise_share": 0.12,
+        "share_of_noise": 0.106,
+        "share_of_clustered": 0.214
+      },
+      "Local authority": {
+        "noise": 0,
+        "clustered": 36,
+        "noise_share": 0.0,
+        "share_of_noise": 0.0,
+        "share_of_clustered": 0.032
+      },
+      "MoH": {
+        "noise": 271,
+        "clustered": 828,
+        "noise_share": 0.247,
+        "share_of_noise": 0.869,
+        "share_of_clustered": 0.734
+      },
+      "NGO": {
+        "noise": 7,
+        "clustered": 16,
+        "noise_share": 0.304,
+        "share_of_noise": 0.022,
+        "share_of_clustered": 0.014
+      }
+    },
+    "nn_km_noise": {
+      "median": 13.6,
+      "p90": 32.7,
+      "max": 78.2
+    },
+    "nn_km_clustered": {
+      "median": 3.9,
+      "p90": 8.6,
+      "max": 24.8
+    },
+    "hc_to_hospital_noise": {
+      "median": 27.3,
+      "p90": 55.9,
+      "max": 98.4
+    },
+    "hc_to_hospital_clustered": {
+      "median": 6.7,
+      "p90": 15.0,
+      "max": 31.1
+    },
+    "hc_noise_n": 233,
+    "hc_noise_over_50km": 37,
+    "hc_noise_over_50km_counties": {
+      "Wajir": 9,
+      "Marsabit": 7,
+      "Narok": 6,
+      "Turkana": 5,
+      "Kajiado": 4,
+      "Mandera": 3,
+      "Isiolo": 1,
+      "Laikipia": 1,
+      "Lamu": 1
+    },
+    "most_isolated": [
+      {
+        "Name": "Dukana Health Centre",
+        "Type": "Health Centre",
+        "County": "Marsabit",
+        "NN_km": 78.2
+      },
+      {
+        "Name": "Arbajahan Health Centre",
+        "Type": "Health Centre",
+        "County": "Wajir",
+        "NN_km": 75.5
+      },
+      {
+        "Name": "Gerille Health Centre",
+        "Type": "Health Centre",
+        "County": "Wajir",
+        "NN_km": 60.7
+      },
+      {
+        "Name": "Hadado Health Centre",
+        "Type": "Health Centre",
+        "County": "Wajir",
+        "NN_km": 56.5
+      },
+      {
+        "Name": "Kiunga Health Centre",
+        "Type": "Health Centre",
+        "County": "Lamu",
+        "NN_km": 54.5
+      },
+      {
+        "Name": "Kalokol AIC Health Centre",
+        "Type": "Health Centre",
+        "County": "Turkana",
+        "NN_km": 54.4
+      },
+      {
+        "Name": "Illeret Health Centre",
+        "Type": "Health Centre",
+        "County": "Marsabit",
+        "NN_km": 52.7
+      },
+      {
+        "Name": "Kargi Health Centre",
+        "Type": "Health Centre",
+        "County": "Marsabit",
+        "NN_km": 50.4
+      }
+    ]
+  }
+}

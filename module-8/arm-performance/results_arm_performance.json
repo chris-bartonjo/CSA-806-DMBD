@@ -1,0 +1,569 @@
+{
+  "datasets": [
+    {
+      "dataset": "Groceries",
+      "baskets": 14963,
+      "items": 167,
+      "mean_items": 2.54,
+      "median_items": 2,
+      "max_items": 10,
+      "density": 0.0152
+    },
+    {
+      "dataset": "Online Retail",
+      "baskets": 19773,
+      "items": 3994,
+      "mean_items": 26.14,
+      "median_items": 15,
+      "max_items": 1106,
+      "density": 0.0065
+    }
+  ],
+  "benchmark": [
+    {
+      "dataset": "Groceries",
+      "min_support": 0.02,
+      "algorithm": "Apriori",
+      "itemsets": 38,
+      "seconds": 0.00371,
+      "peak_mb": 30.22625
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.02,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 38,
+      "seconds": 0.00332,
+      "peak_mb": 0.53257
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.02,
+      "algorithm": "FP-Growth",
+      "itemsets": 38,
+      "seconds": 0.01777,
+      "peak_mb": 1.02916
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.02,
+      "algorithm": "ECLAT",
+      "itemsets": 38,
+      "seconds": 0.00667,
+      "peak_mb": 0.33189
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.01,
+      "algorithm": "Apriori",
+      "itemsets": 69,
+      "seconds": 0.01023,
+      "peak_mb": 86.45556
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.01,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 69,
+      "seconds": 0.00505,
+      "peak_mb": 0.53312
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.01,
+      "algorithm": "FP-Growth",
+      "itemsets": 69,
+      "seconds": 0.02288,
+      "peak_mb": 1.90847
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.01,
+      "algorithm": "ECLAT",
+      "itemsets": 69,
+      "seconds": 0.00691,
+      "peak_mb": 0.34516
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.005,
+      "algorithm": "Apriori",
+      "itemsets": 126,
+      "seconds": 0.01869,
+      "peak_mb": 167.82296
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.005,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 126,
+      "seconds": 0.00645,
+      "peak_mb": 0.5344
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.005,
+      "algorithm": "FP-Growth",
+      "itemsets": 126,
+      "seconds": 0.02242,
+      "peak_mb": 2.50045
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.005,
+      "algorithm": "ECLAT",
+      "itemsets": 126,
+      "seconds": 0.00739,
+      "peak_mb": 0.36331
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.002,
+      "algorithm": "Apriori",
+      "itemsets": 330,
+      "seconds": 0.03912,
+      "peak_mb": 337.36669
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.002,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 330,
+      "seconds": 0.01093,
+      "peak_mb": 0.55107
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.002,
+      "algorithm": "FP-Growth",
+      "itemsets": 330,
+      "seconds": 0.02687,
+      "peak_mb": 3.21344
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.002,
+      "algorithm": "ECLAT",
+      "itemsets": 330,
+      "seconds": 0.00899,
+      "peak_mb": 0.44396
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.001,
+      "algorithm": "Apriori",
+      "itemsets": 750,
+      "seconds": 0.06773,
+      "peak_mb": 472.30779
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.001,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 750,
+      "seconds": 0.01898,
+      "peak_mb": 0.57774
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.001,
+      "algorithm": "FP-Growth",
+      "itemsets": 750,
+      "seconds": 0.02813,
+      "peak_mb": 3.55614
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.001,
+      "algorithm": "ECLAT",
+      "itemsets": 750,
+      "seconds": 0.01122,
+      "peak_mb": 0.54994
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.05,
+      "algorithm": "Apriori",
+      "itemsets": 33,
+      "seconds": 0.01637,
+      "peak_mb": 30.09304
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.05,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 33,
+      "seconds": 0.22588,
+      "peak_mb": 8.84809
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.05,
+      "algorithm": "FP-Growth",
+      "itemsets": 33,
+      "seconds": 0.2617,
+      "peak_mb": 4.75862
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.05,
+      "algorithm": "ECLAT",
+      "itemsets": 33,
+      "seconds": 0.09872,
+      "peak_mb": 8.6614
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.04,
+      "algorithm": "Apriori",
+      "itemsets": 66,
+      "seconds": 0.02502,
+      "peak_mb": 117.91541
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.04,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 66,
+      "seconds": 0.35444,
+      "peak_mb": 8.85295
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.04,
+      "algorithm": "FP-Growth",
+      "itemsets": 66,
+      "seconds": 0.26896,
+      "peak_mb": 12.25164
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.04,
+      "algorithm": "ECLAT",
+      "itemsets": 66,
+      "seconds": 0.09662,
+      "peak_mb": 8.67359
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.03,
+      "algorithm": "Apriori",
+      "itemsets": 141,
+      "seconds": 0.05849,
+      "peak_mb": 489.46186
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.03,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 141,
+      "seconds": 0.59227,
+      "peak_mb": 8.8632
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.03,
+      "algorithm": "FP-Growth",
+      "itemsets": 141,
+      "seconds": 0.3502,
+      "peak_mb": 26.43332
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.03,
+      "algorithm": "ECLAT",
+      "itemsets": 141,
+      "seconds": 0.10316,
+      "peak_mb": 8.70116
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.025,
+      "algorithm": "Apriori",
+      "itemsets": 226,
+      "seconds": 0.10731,
+      "peak_mb": 1005.52945
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.025,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 226,
+      "seconds": 0.79048,
+      "peak_mb": 8.87216
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.025,
+      "algorithm": "FP-Growth",
+      "itemsets": 226,
+      "seconds": 0.52745,
+      "peak_mb": 36.67443
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.025,
+      "algorithm": "ECLAT",
+      "itemsets": 226,
+      "seconds": 0.10549,
+      "peak_mb": 8.72861
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.02,
+      "algorithm": "Apriori",
+      "itemsets": 382,
+      "seconds": 1.28884,
+      "peak_mb": 2538.11356
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.02,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 382,
+      "seconds": 1.18409,
+      "peak_mb": 8.8959
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.02,
+      "algorithm": "FP-Growth",
+      "itemsets": 382,
+      "seconds": 0.64813,
+      "peak_mb": 53.30518
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.02,
+      "algorithm": "ECLAT",
+      "itemsets": 382,
+      "seconds": 0.12152,
+      "peak_mb": 8.76613
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.015,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 718,
+      "seconds": 1.71188,
+      "peak_mb": 8.9415
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.015,
+      "algorithm": "FP-Growth",
+      "itemsets": 718,
+      "seconds": 0.90634,
+      "peak_mb": 74.5789
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.015,
+      "algorithm": "ECLAT",
+      "itemsets": 718,
+      "seconds": 0.14901,
+      "peak_mb": 8.87227
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.01,
+      "algorithm": "Apriori (low memory)",
+      "itemsets": 1874,
+      "seconds": 3.41417,
+      "peak_mb": 9.21456
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.01,
+      "algorithm": "FP-Growth",
+      "itemsets": 1874,
+      "seconds": 1.52539,
+      "peak_mb": 105.74834
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.01,
+      "algorithm": "ECLAT",
+      "itemsets": 1874,
+      "seconds": 0.25324,
+      "peak_mb": 9.33698
+    }
+  ],
+  "candidates": [
+    {
+      "dataset": "Groceries",
+      "min_support": 0.02,
+      "frequent_items": 38,
+      "candidate_pairs": 703,
+      "block_mb_pairs": 20.1
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.01,
+      "frequent_items": 64,
+      "candidate_pairs": 2016,
+      "block_mb_pairs": 57.5
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.005,
+      "frequent_items": 89,
+      "candidate_pairs": 3916,
+      "block_mb_pairs": 111.8
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.002,
+      "frequent_items": 126,
+      "candidate_pairs": 7875,
+      "block_mb_pairs": 224.7
+    },
+    {
+      "dataset": "Groceries",
+      "min_support": 0.001,
+      "frequent_items": 149,
+      "candidate_pairs": 11026,
+      "block_mb_pairs": 314.7
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.05,
+      "frequent_items": 33,
+      "candidate_pairs": 528,
+      "block_mb_pairs": 19.9
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.04,
+      "frequent_items": 65,
+      "candidate_pairs": 2080,
+      "block_mb_pairs": 78.4
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.03,
+      "frequent_items": 132,
+      "candidate_pairs": 8646,
+      "block_mb_pairs": 326.1
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.025,
+      "frequent_items": 189,
+      "candidate_pairs": 17766,
+      "block_mb_pairs": 670.0
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.02,
+      "frequent_items": 300,
+      "candidate_pairs": 44850,
+      "block_mb_pairs": 1691.5
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.015,
+      "frequent_items": 478,
+      "candidate_pairs": 114003,
+      "block_mb_pairs": 4299.5
+    },
+    {
+      "dataset": "Online Retail",
+      "min_support": 0.01,
+      "frequent_items": 822,
+      "candidate_pairs": 337431,
+      "block_mb_pairs": 12725.9
+    }
+  ],
+  "onehot_mb": {
+    "Groceries": 2.4,
+    "Online Retail": 75.3
+  },
+  "top_retail": [
+    {
+      "rule": "PINK REGENCY TEACUP AND SAUCER  \u2192  GREEN REGENCY TEACUP AND SAUCER + ROSES REGENCY TEACUP AND SAUCER",
+      "support": 0.0274,
+      "confidence": 0.7072,
+      "lift": 18.2311
+    },
+    {
+      "rule": "GREEN REGENCY TEACUP AND SAUCER + ROSES REGENCY TEACUP AND SAUCER  \u2192  PINK REGENCY TEACUP AND SAUCER",
+      "support": 0.0274,
+      "confidence": 0.7053,
+      "lift": 18.2311
+    },
+    {
+      "rule": "PINK REGENCY TEACUP AND SAUCER + ROSES REGENCY TEACUP AND SAUCER  \u2192  GREEN REGENCY TEACUP AND SAUCER",
+      "support": 0.0274,
+      "confidence": 0.9047,
+      "lift": 17.6587
+    },
+    {
+      "rule": "GREEN REGENCY TEACUP AND SAUCER  \u2192  PINK REGENCY TEACUP AND SAUCER",
+      "support": 0.032,
+      "confidence": 0.6239,
+      "lift": 16.1257
+    },
+    {
+      "rule": "PINK REGENCY TEACUP AND SAUCER  \u2192  GREEN REGENCY TEACUP AND SAUCER",
+      "support": 0.032,
+      "confidence": 0.8261,
+      "lift": 16.1257
+    },
+    {
+      "rule": "GREEN REGENCY TEACUP AND SAUCER + PINK REGENCY TEACUP AND SAUCER  \u2192  ROSES REGENCY TEACUP AND SAUCER",
+      "support": 0.0274,
+      "confidence": 0.856,
+      "lift": 15.8929
+    },
+    {
+      "rule": "GARDENERS KNEELING PAD CUP OF TEA  \u2192  GARDENERS KNEELING PAD KEEP CALM",
+      "support": 0.0276,
+      "confidence": 0.7203,
+      "lift": 15.6
+    },
+    {
+      "rule": "REGENCY CAKESTAND 3 TIER + ROSES REGENCY TEACUP AND SAUCER  \u2192  GREEN REGENCY TEACUP AND SAUCER",
+      "support": 0.0206,
+      "confidence": 0.7771,
+      "lift": 15.1692
+    }
+  ],
+  "top_groceries": [
+    {
+      "rule": "ham  \u2192  whole milk",
+      "support": 0.0027,
+      "confidence": 0.1602,
+      "lift": 1.0141
+    },
+    {
+      "rule": "frankfurter  \u2192  other vegetables",
+      "support": 0.0051,
+      "confidence": 0.1363,
+      "lift": 1.1161
+    },
+    {
+      "rule": "frozen meals  \u2192  other vegetables",
+      "support": 0.0021,
+      "confidence": 0.1275,
+      "lift": 1.0441
+    },
+    {
+      "rule": "meat  \u2192  other vegetables",
+      "support": 0.0021,
+      "confidence": 0.127,
+      "lift": 1.04
+    },
+    {
+      "rule": "berries  \u2192  other vegetables",
+      "support": 0.0027,
+      "confidence": 0.1227,
+      "lift": 1.0049
+    }
+  ],
+  "versions": {
+    "python": "3.14.7",
+    "mlxtend": "0.25.0",
+    "pandas": "3.1.1"
+  }
+}

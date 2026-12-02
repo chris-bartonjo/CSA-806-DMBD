@@ -1,0 +1,11 @@
+ultralytics==8.4.225
+torch
+torchvision
+opencv-python
+lap
+pandas
+numpy
+matplotlib
+jupyter
+nbformat
+nbclient

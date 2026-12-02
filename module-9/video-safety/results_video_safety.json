@@ -1,0 +1,309 @@
+{
+  "model": "yolo26m.pt",
+  "seg_model": "yolo26m-seg.pt",
+  "device": "mps",
+  "ultralytics": "8.4.225",
+  "opencv": "5.1.0",
+  "meta": [
+    {
+      "clip": "Walkway",
+      "file": "vtest.avi",
+      "frames": 795,
+      "fps": 10.0,
+      "width": 768,
+      "height": 576,
+      "seconds": 79.5
+    },
+    {
+      "clip": "Car park",
+      "file": "person-bicycle-car-detection.mp4",
+      "frames": 647,
+      "fps": 12.0,
+      "width": 768,
+      "height": 432,
+      "seconds": 53.9
+    }
+  ],
+  "scene_cuts": {
+    "Walkway": [],
+    "Car park": []
+  },
+  "max_hist_distance": {
+    "Walkway": 0.097,
+    "Car park": 0.269
+  },
+  "speed_fps": {
+    "Walkway": 30.0,
+    "Car park": 38.1
+  },
+  "detections": {
+    "Walkway": {
+      "person": 4710,
+      "truck": 808,
+      "car": 783
+    },
+    "Car park": {
+      "person": 230,
+      "car": 125,
+      "bicycle": 79
+    }
+  },
+  "tracks": {
+    "Walkway": {
+      "car": 2,
+      "person": 35,
+      "truck": 5
+    },
+    "Car park": {
+      "bicycle": 2,
+      "car": 2,
+      "person": 8
+    }
+  },
+  "mean_conf": {
+    "Walkway": 0.815,
+    "Car park": 0.8
+  },
+  "summary": {
+    "Walkway": {
+      "people_peak": 9,
+      "people_mean": 5.92,
+      "person_tracks": 35,
+      "median_seconds": 10.7,
+      "lingering": 8,
+      "linger_tracks": [
+        {
+          "track": 3,
+          "seconds": 15.5,
+          "moved": 0.15,
+          "x1": 414.41,
+          "y1": 288.23
+        },
+        {
+          "track": 7,
+          "seconds": 36.4,
+          "moved": 0.06,
+          "x1": 758.16,
+          "y1": 359.13
+        },
+        {
+          "track": 8,
+          "seconds": 34.9,
+          "moved": 0.06,
+          "x1": 756.36,
+          "y1": 336.58
+        },
+        {
+          "track": 13,
+          "seconds": 35.5,
+          "moved": 0.09,
+          "x1": 754.04,
+          "y1": 325.93
+        },
+        {
+          "track": 25,
+          "seconds": 18.6,
+          "moved": 0.09,
+          "x1": 477.48,
+          "y1": 241.9
+        },
+        {
+          "track": 31,
+          "seconds": 17.6,
+          "moved": 0.03,
+          "x1": 732.09,
+          "y1": 413.34
+        },
+        {
+          "track": 41,
+          "seconds": 32.0,
+          "moved": 0.11,
+          "x1": 531.22,
+          "y1": 268.65
+        },
+        {
+          "track": 45,
+          "seconds": 11.6,
+          "moved": 0.01,
+          "x1": 756.65,
+          "y1": 345.19
+        }
+      ],
+      "vehicle_tracks": [
+        {
+          "state": "parked",
+          "cls": "car",
+          "n": 2
+        },
+        {
+          "state": "parked",
+          "cls": "truck",
+          "n": 3
+        }
+      ],
+      "segments": [
+        {
+          "start_s": 2.0,
+          "end_s": 16.0,
+          "level": "low",
+          "motion": 1.18,
+          "people_mean": 6.4
+        },
+        {
+          "start_s": 16.0,
+          "end_s": 30.0,
+          "level": "normal",
+          "motion": 1.56,
+          "people_mean": 6.9
+        },
+        {
+          "start_s": 30.0,
+          "end_s": 32.0,
+          "level": "low",
+          "motion": 1.35,
+          "people_mean": 6.0
+        },
+        {
+          "start_s": 32.0,
+          "end_s": 38.0,
+          "level": "normal",
+          "motion": 1.5,
+          "people_mean": 5.4
+        },
+        {
+          "start_s": 38.0,
+          "end_s": 48.0,
+          "level": "low",
+          "motion": 0.92,
+          "people_mean": 3.1
+        },
+        {
+          "start_s": 48.0,
+          "end_s": 50.0,
+          "level": "normal",
+          "motion": 1.5,
+          "people_mean": 4.0
+        },
+        {
+          "start_s": 50.0,
+          "end_s": 76.0,
+          "level": "high",
+          "motion": 2.44,
+          "people_mean": 6.5
+        },
+        {
+          "start_s": 76.0,
+          "end_s": 78.0,
+          "level": "normal",
+          "motion": 2.01,
+          "people_mean": 6.8
+        }
+      ]
+    },
+    "Car park": {
+      "people_peak": 2,
+      "people_mean": 0.36,
+      "person_tracks": 8,
+      "median_seconds": 2.0,
+      "lingering": 0,
+      "linger_tracks": [],
+      "vehicle_tracks": [
+        {
+          "state": "moving",
+          "cls": "bicycle",
+          "n": 2
+        },
+        {
+          "state": "moving",
+          "cls": "car",
+          "n": 2
+        }
+      ],
+      "segments": [
+        {
+          "start_s": 2.0,
+          "end_s": 4.0,
+          "level": "high",
+          "motion": 0.59,
+          "people_mean": 1.0
+        },
+        {
+          "start_s": 4.0,
+          "end_s": 14.0,
+          "level": "normal",
+          "motion": 0.34,
+          "people_mean": 0.3
+        },
+        {
+          "start_s": 14.0,
+          "end_s": 20.0,
+          "level": "high",
+          "motion": 3.87,
+          "people_mean": 0.0
+        },
+        {
+          "start_s": 20.0,
+          "end_s": 26.0,
+          "level": "low",
+          "motion": 0.01,
+          "people_mean": 0.1
+        },
+        {
+          "start_s": 26.0,
+          "end_s": 28.0,
+          "level": "normal",
+          "motion": 0.13,
+          "people_mean": 0.8
+        },
+        {
+          "start_s": 28.0,
+          "end_s": 36.0,
+          "level": "low",
+          "motion": 0.06,
+          "people_mean": 0.1
+        },
+        {
+          "start_s": 36.0,
+          "end_s": 38.0,
+          "level": "normal",
+          "motion": 0.12,
+          "people_mean": 0.0
+        },
+        {
+          "start_s": 38.0,
+          "end_s": 40.0,
+          "level": "low",
+          "motion": 0.0,
+          "people_mean": 0.0
+        },
+        {
+          "start_s": 40.0,
+          "end_s": 42.0,
+          "level": "normal",
+          "motion": 0.24,
+          "people_mean": 0.9
+        },
+        {
+          "start_s": 42.0,
+          "end_s": 50.0,
+          "level": "high",
+          "motion": 3.12,
+          "people_mean": 1.0
+        },
+        {
+          "start_s": 50.0,
+          "end_s": 52.0,
+          "level": "low",
+          "motion": 0.1,
+          "people_mean": 0.0
+        }
+      ],
+      "close_pass_pairs": 0,
+      "close_pass_frames": 0,
+      "frames_person_and_moving_vehicle": 61,
+      "closest_gap_share_of_height": 0.249,
+      "closest_gap_s": 46.3
+    }
+  },
+  "close_pass_examples": []
+}

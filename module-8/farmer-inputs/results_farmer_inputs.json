@@ -1,0 +1,439 @@
+{
+  "lines": 6173,
+  "farmers": 989,
+  "baskets": 3437,
+  "mean_basket": 1.8,
+  "basket_sizes": {
+    "1": 1716,
+    "2": 1005,
+    "3": 493,
+    "4": 162,
+    "5": 49,
+    "6": 9,
+    "7": 3
+  },
+  "support_family": {
+    "Herbicide": 0.3163,
+    "Soybean seed": 0.2814,
+    "NPK basal": 0.2749,
+    "Maize seed": 0.2182,
+    "Insecticide": 0.183,
+    "Groundnut seed": 0.1673,
+    "N top-dress": 0.1286,
+    "Sorghum seed": 0.0981,
+    "Millet seed": 0.096
+  },
+  "min_support": 0.01,
+  "itemsets": 55,
+  "same_itemsets": true,
+  "itemsets_product": 59,
+  "t_apriori_ms": 1.18,
+  "t_fpgrowth_ms": 3.7,
+  "timing": [
+    {
+      "rows": 3437,
+      "min_support": 0.05,
+      "apriori_s": 0.0004,
+      "fpgrowth_s": 0.003
+    },
+    {
+      "rows": 3437,
+      "min_support": 0.01,
+      "apriori_s": 0.0006,
+      "fpgrowth_s": 0.0032
+    },
+    {
+      "rows": 3437,
+      "min_support": 0.005,
+      "apriori_s": 0.0007,
+      "fpgrowth_s": 0.0032
+    },
+    {
+      "rows": 34370,
+      "min_support": 0.05,
+      "apriori_s": 0.0007,
+      "fpgrowth_s": 0.0266
+    },
+    {
+      "rows": 34370,
+      "min_support": 0.01,
+      "apriori_s": 0.0015,
+      "fpgrowth_s": 0.0273
+    },
+    {
+      "rows": 34370,
+      "min_support": 0.005,
+      "apriori_s": 0.0018,
+      "fpgrowth_s": 0.0277
+    },
+    {
+      "rows": 171850,
+      "min_support": 0.05,
+      "apriori_s": 0.0022,
+      "fpgrowth_s": 0.1359
+    },
+    {
+      "rows": 171850,
+      "min_support": 0.01,
+      "apriori_s": 0.0058,
+      "fpgrowth_s": 0.1376
+    },
+    {
+      "rows": 171850,
+      "min_support": 0.005,
+      "apriori_s": 0.0073,
+      "fpgrowth_s": 0.1368
+    },
+    {
+      "rows": 343700,
+      "min_support": 0.05,
+      "apriori_s": 0.004,
+      "fpgrowth_s": 0.2655
+    },
+    {
+      "rows": 343700,
+      "min_support": 0.01,
+      "apriori_s": 0.0115,
+      "fpgrowth_s": 0.2648
+    },
+    {
+      "rows": 343700,
+      "min_support": 0.005,
+      "apriori_s": 0.0146,
+      "fpgrowth_s": 0.2652
+    }
+  ],
+  "n_rules": 140,
+  "n_strong": 17,
+  "strong_family": [
+    {
+      "rule": "Herbicide + NPK basal  \u2192  N top-dress",
+      "support": 0.0332,
+      "confidence": 0.5067,
+      "lift": 3.94
+    },
+    {
+      "rule": "Millet seed + NPK basal  \u2192  N top-dress",
+      "support": 0.014,
+      "confidence": 0.4848,
+      "lift": 3.77
+    },
+    {
+      "rule": "Groundnut seed + NPK basal  \u2192  N top-dress",
+      "support": 0.0154,
+      "confidence": 0.469,
+      "lift": 3.647
+    },
+    {
+      "rule": "N top-dress  \u2192  NPK basal",
+      "support": 0.1286,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "NPK basal  \u2192  N top-dress",
+      "support": 0.1286,
+      "confidence": 0.4677,
+      "lift": 3.637
+    },
+    {
+      "rule": "Herbicide + N top-dress  \u2192  NPK basal",
+      "support": 0.0332,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "N top-dress + Soybean seed  \u2192  NPK basal",
+      "support": 0.0288,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "Maize seed + N top-dress  \u2192  NPK basal",
+      "support": 0.025,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "Groundnut seed + N top-dress  \u2192  NPK basal",
+      "support": 0.0154,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "Millet seed + N top-dress  \u2192  NPK basal",
+      "support": 0.014,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "Insecticide + N top-dress  \u2192  NPK basal",
+      "support": 0.0122,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "N top-dress + Sorghum seed  \u2192  NPK basal",
+      "support": 0.0105,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "NPK basal + Soybean seed  \u2192  N top-dress",
+      "support": 0.0288,
+      "confidence": 0.4626,
+      "lift": 3.597
+    },
+    {
+      "rule": "NPK basal + Sorghum seed  \u2192  N top-dress",
+      "support": 0.0105,
+      "confidence": 0.4615,
+      "lift": 3.589
+    },
+    {
+      "rule": "Maize seed + NPK basal  \u2192  N top-dress",
+      "support": 0.025,
+      "confidence": 0.4574,
+      "lift": 3.557
+    },
+    {
+      "rule": "Insecticide + NPK basal  \u2192  N top-dress",
+      "support": 0.0122,
+      "confidence": 0.4078,
+      "lift": 3.171
+    },
+    {
+      "rule": "Herbicide + Maize seed  \u2192  NPK basal",
+      "support": 0.018,
+      "confidence": 0.4052,
+      "lift": 1.474
+    }
+  ],
+  "strong_product": [
+    {
+      "rule": "Glyphosate + NPK 15-15-15  \u2192  Urea",
+      "support": 0.0145,
+      "confidence": 0.3937,
+      "lift": 4.351
+    },
+    {
+      "rule": "Ammonium sulphate  \u2192  NPK 15-15-15",
+      "support": 0.0241,
+      "confidence": 0.6336,
+      "lift": 4.078
+    },
+    {
+      "rule": "Glyphosate + Urea  \u2192  NPK 15-15-15",
+      "support": 0.0145,
+      "confidence": 0.6098,
+      "lift": 3.925
+    },
+    {
+      "rule": "NPK 23-10-5  \u2192  Urea",
+      "support": 0.0399,
+      "confidence": 0.3333,
+      "lift": 3.684
+    },
+    {
+      "rule": "Urea  \u2192  NPK 23-10-5",
+      "support": 0.0399,
+      "confidence": 0.4405,
+      "lift": 3.684
+    },
+    {
+      "rule": "NPK 15-15-15  \u2192  Urea",
+      "support": 0.0506,
+      "confidence": 0.3258,
+      "lift": 3.601
+    },
+    {
+      "rule": "Urea  \u2192  NPK 15-15-15",
+      "support": 0.0506,
+      "confidence": 0.5595,
+      "lift": 3.601
+    },
+    {
+      "rule": "Ammonium sulphate  \u2192  NPK 23-10-5",
+      "support": 0.014,
+      "confidence": 0.3664,
+      "lift": 3.064
+    }
+  ],
+  "weak": [
+    {
+      "rule": "N top-dress  \u2192  Insecticide",
+      "support": 0.0122,
+      "confidence": 0.095,
+      "lift": 0.519
+    },
+    {
+      "rule": "Soybean seed  \u2192  Groundnut seed",
+      "support": 0.0271,
+      "confidence": 0.0962,
+      "lift": 0.575
+    },
+    {
+      "rule": "NPK basal  \u2192  Insecticide",
+      "support": 0.03,
+      "confidence": 0.109,
+      "lift": 0.596
+    },
+    {
+      "rule": "Maize seed  \u2192  Sorghum seed",
+      "support": 0.0134,
+      "confidence": 0.0613,
+      "lift": 0.626
+    },
+    {
+      "rule": "Maize seed  \u2192  Herbicide",
+      "support": 0.0445,
+      "confidence": 0.204,
+      "lift": 0.645
+    },
+    {
+      "rule": "Insecticide  \u2192  Groundnut seed",
+      "support": 0.0198,
+      "confidence": 0.1081,
+      "lift": 0.646
+    },
+    {
+      "rule": "Maize seed  \u2192  Insecticide",
+      "support": 0.0271,
+      "confidence": 0.124,
+      "lift": 0.678
+    },
+    {
+      "rule": "Sorghum seed  \u2192  Herbicide",
+      "support": 0.0212,
+      "confidence": 0.2166,
+      "lift": 0.685
+    },
+    {
+      "rule": "Millet seed  \u2192  Groundnut seed",
+      "support": 0.0113,
+      "confidence": 0.1182,
+      "lift": 0.706
+    },
+    {
+      "rule": "Insecticide  \u2192  Herbicide",
+      "support": 0.0413,
+      "confidence": 0.2258,
+      "lift": 0.714
+    },
+    {
+      "rule": "NPK basal  \u2192  Groundnut seed",
+      "support": 0.0329,
+      "confidence": 0.1196,
+      "lift": 0.715
+    },
+    {
+      "rule": "N top-dress  \u2192  Groundnut seed",
+      "support": 0.0154,
+      "confidence": 0.1199,
+      "lift": 0.717
+    },
+    {
+      "rule": "Groundnut seed  \u2192  Herbicide",
+      "support": 0.0381,
+      "confidence": 0.2278,
+      "lift": 0.72
+    },
+    {
+      "rule": "Millet seed  \u2192  Insecticide",
+      "support": 0.0128,
+      "confidence": 0.1333,
+      "lift": 0.729
+    },
+    {
+      "rule": "Maize seed  \u2192  Groundnut seed",
+      "support": 0.0271,
+      "confidence": 0.124,
+      "lift": 0.741
+    },
+    {
+      "rule": "NPK basal  \u2192  Herbicide",
+      "support": 0.0655,
+      "confidence": 0.2381,
+      "lift": 0.753
+    },
+    {
+      "rule": "Maize seed  \u2192  Soybean seed",
+      "support": 0.0468,
+      "confidence": 0.2147,
+      "lift": 0.763
+    },
+    {
+      "rule": "Soybean seed  \u2192  Herbicide",
+      "support": 0.0695,
+      "confidence": 0.2472,
+      "lift": 0.781
+    },
+    {
+      "rule": "N top-dress  \u2192  Soybean seed",
+      "support": 0.0288,
+      "confidence": 0.224,
+      "lift": 0.796
+    }
+  ],
+  "to_npk": [
+    {
+      "rule": "Groundnut seed  \u2192  NPK basal",
+      "support": 0.033,
+      "confidence": 0.197,
+      "lift": 0.715
+    },
+    {
+      "rule": "Maize seed  \u2192  NPK basal",
+      "support": 0.055,
+      "confidence": 0.251,
+      "lift": 0.912
+    },
+    {
+      "rule": "Insecticide  \u2192  NPK basal",
+      "support": 0.03,
+      "confidence": 0.164,
+      "lift": 0.596
+    },
+    {
+      "rule": "Soybean seed  \u2192  NPK basal",
+      "support": 0.062,
+      "confidence": 0.221,
+      "lift": 0.805
+    },
+    {
+      "rule": "Herbicide  \u2192  NPK basal",
+      "support": 0.065,
+      "confidence": 0.207,
+      "lift": 0.753
+    },
+    {
+      "rule": "N top-dress  \u2192  NPK basal",
+      "support": 0.129,
+      "confidence": 1.0,
+      "lift": 3.637
+    },
+    {
+      "rule": "Millet seed  \u2192  NPK basal",
+      "support": 0.029,
+      "confidence": 0.3,
+      "lift": 1.091
+    },
+    {
+      "rule": "Sorghum seed  \u2192  NPK basal",
+      "support": 0.023,
+      "confidence": 0.231,
+      "lift": 0.842
+    }
+  ],
+  "per_acre": {
+    "Groundnut seed": 4.3,
+    "Herbicide": 0.9,
+    "Insecticide": 0.3,
+    "Maize seed": 2.4,
+    "Millet seed": 0.9,
+    "N top-dress": 16.3,
+    "NPK basal": 32.6,
+    "Sorghum seed": 1.0,
+    "Soybean seed": 4.2
+  }
+}

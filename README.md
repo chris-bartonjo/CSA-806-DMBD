@@ -11,5 +11,6 @@ Practical work for CSA 806, organised by module.
 | 6 | Classification, Machine Learning Model Development and Evaluation | [Logistic regression, decision tree, KNN, SVM kernels and Random Forest on churn, Titanic and breast cancer data](module-6/ml-assignment/) |
 | 7 | Clustering, Mini-Project 2 | [DBSCAN on Kenyan public health centres and hospitals, with eps and minPts tuned and the noise points mapped](module-7/dbscan-facilities/) |
 | 7 | Clustering, Mini-Project 3 | [Spark K-Means and Bisecting K-Means of Kenyan counties by soil and rainfall, and HDFS plus Spark clustering of microfinance clients with feature selection](module-7/mini-project-3/) |
+| 8 | Association Rules Mining, Mini-project | [Farmer input purchase analysis with Apriori and FP-Growth, and input bundle recommendations](module-8/farmer-inputs/) |
 
 Each project folder has its own README with instructions for running it.

@@ -1,0 +1,8 @@
+kagglehub
+pandas
+numpy
+matplotlib
+mlxtend>=0.25
+jupyter
+nbformat
+nbclient

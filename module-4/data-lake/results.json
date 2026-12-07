@@ -1,0 +1,32 @@
+{
+  "raw_rows": {
+    "admission_rows": 187467,
+    "vaccination_rows": 12690,
+    "sensor_rows": 152280
+  },
+  "raw_mb": 26.2,
+  "cleansed_mb": 4.6,
+  "rows": {
+    "adm_clean": 186714,
+    "sensor_clean": 152280,
+    "vac_clean": 12690,
+    "daily_admissions": 17657,
+    "water_daily": 4230,
+    "vac_weekly": 1974
+  },
+  "admission_rows_dropped": 753,
+  "event_county": "Kisumu",
+  "chlorine_drop_day": "2026-09-30",
+  "first_water_breach": "2026-09-30",
+  "first_c2_alert_event_county": "2026-10-02",
+  "c2_alerts_total": 39,
+  "c2_alerts_other_counties": 33,
+  "c2_alerts_event_county_before_event": 0,
+  "water_alert_days_other_counties": 0,
+  "days_with_1_or_2_stray_breaches": 52,
+  "linked_alerts_total": 6,
+  "linked_alerts_counties": [
+    "Kisumu"
+  ],
+  "first_linked_alert": "2026-10-02"
+}

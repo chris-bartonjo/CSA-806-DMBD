@@ -1,0 +1,24 @@
+flowchart LR
+  S1["Hospital EMRs and KHIS<br/>admissions and patients"] --> N
+  S2["County vaccination<br/>registers"] --> N
+  S3["Clinic water sensors<br/>chlorine and turbidity"] --> K
+  N["Apache NiFi batch<br/>hourly and nightly<br/>run by Airflow"] --> R
+  K["Apache Kafka stream<br/>reading every 15 min"] --> R
+  subgraph ONP["On-premises in Kenya (MinIO and Spark)"]
+    R["RAW ZONE<br/>files as received<br/>append only"] -- "Spark<br/>cleaning" --> C["CLEANSED ZONE<br/>Parquet, validated<br/>pseudonymized"]
+  end
+  subgraph CLD["Cloud (S3, Spark and Trino)"]
+    U["CURATED ZONE<br/>county daily counts<br/>no personal data"] --> Q["Trino SQL<br/>and Spark jobs"] --> D["Superset and Grafana<br/>dashboards, SMS alerts"]
+  end
+  C -- "aggregates<br/>only" --> U
+  K -. "streaming<br/>water alerts" .-> D
+  G["Governance in every zone<br/>Atlas catalog and lineage, Ranger roles, KMS encryption, audit logs"]
+  C ~~~ G
+  classDef zone fill:#e8f0fa,stroke:#2f5f8f,stroke-width:2px;
+  classDef box fill:#ffffff,stroke:#777;
+  classDef gov fill:#fdf1e6,stroke:#c77d2e;
+  class R,C,U zone;
+  class S1,S2,S3,N,K,Q,D box;
+  class G gov;
+  style ONP fill:#f6f6f6,stroke:#999
+  style CLD fill:#f6f6f6,stroke:#999
